@@ -1,0 +1,641 @@
+[
+ {
+  "month": "2021-01",
+  "url": "https://www.bundesbank.de/resource/blob/855464/e0e706461acf0f74770def124396782f/472B63F073F071307366337C94F8C870/2021-01-excel-data.xlsx",
+  "docid": 855464,
+  "file": "2021-01-excel-data.xlsx",
+  "bytes": 191878,
+  "sha256": "f8740049f9e0b1a33f8a2333920a4b26276947fb6f20129791969062d02c0d17",
+  "retrieved_utc": "2026-12-04T14:05:14Z"
+ },
+ {
+  "month": "2021-02",
+  "url": "https://www.bundesbank.de/resource/blob/858200/2f3d97beba710f6ddd193c4d0ad62665/472B63F073F071307366337C94F8C870/2021-02-excel-data.xlsx",
+  "docid": 858200,
+  "file": "2021-02-excel-data.xlsx",
+  "bytes": 196261,
+  "sha256": "c59dfac004582ef78a1860155ef11d034b6ab1561125f979d1b01b8fd3c3145a",
+  "retrieved_utc": "2026-12-04T14:05:17Z"
+ },
+ {
+  "month": "2021-03",
+  "url": "https://www.bundesbank.de/resource/blob/860148/596263cf6d6faab11b6562d24c87b702/472B63F073F071307366337C94F8C870/2021-03-excel-data.xlsx",
+  "docid": 860148,
+  "file": "2021-03-excel-data.xlsx",
+  "bytes": 229955,
+  "sha256": "5414e171b386c0f405221b4572cdd7b6c985fc91028cd209b0d152e602561395",
+  "retrieved_utc": "2026-12-04T14:05:19Z"
+ },
+ {
+  "month": "2021-04",
+  "url": "https://www.bundesbank.de/resource/blob/862950/e1545afe0182600ae20bcdb2184531fa/472B63F073F071307366337C94F8C870/2021-04-excel-data.xlsx",
+  "docid": 862950,
+  "file": "2021-04-excel-data.xlsx",
+  "bytes": 196599,
+  "sha256": "879a40d07b13d54c7eb43d635d3a335fc2ecdfdc447966a00696faeb0e5bb973",
+  "retrieved_utc": "2026-12-04T14:05:20Z"
+ },
+ {
+  "month": "2021-05",
+  "url": "https://www.bundesbank.de/resource/blob/864924/3ebf699be419f68f775f872c819af48d/472B63F073F071307366337C94F8C870/2021-05-excel-data.xlsx",
+  "docid": 864924,
+  "file": "2021-05-excel-data.xlsx",
+  "bytes": 195249,
+  "sha256": "e071efd104342085454472de2ab21bf8e96d882f732e305e72d53e3d5014508e",
+  "retrieved_utc": "2026-12-04T14:05:23Z"
+ },
+ {
+  "month": "2021-06",
+  "url": "https://www.bundesbank.de/resource/blob/866908/f98b6955c60ab27b97f0fd97465e8e9a/472B63F073F071307366337C94F8C870/2021-06-excel-data.xlsx",
+  "docid": 866908,
+  "file": "2021-06-excel-data.xlsx",
+  "bytes": 213494,
+  "sha256": "a9fb084b1174d59b37c8f454df3c0701fab94c3b46da2b554c2ab3fd6a741e93",
+  "retrieved_utc": "2026-12-04T14:05:24Z"
+ },
+ {
+  "month": "2021-07",
+  "url": "https://www.bundesbank.de/resource/blob/867646/904aa4282cfe03b2459657ec16a467dc/472B63F073F071307366337C94F8C870/2021-07-excel-data.xlsx",
+  "docid": 867646,
+  "file": "2021-07-excel-data.xlsx",
+  "bytes": 214997,
+  "sha256": "d3a567bed5cc7241943d934d0ad8a4e67a91efefce17e45d2e5c4c95b0945356",
+  "retrieved_utc": "2026-12-04T14:05:26Z"
+ },
+ {
+  "month": "2021-08",
+  "url": "https://www.bundesbank.de/resource/blob/869456/4fabf34ea670310ff4d4f7505049fbb2/472B63F073F071307366337C94F8C870/2021-08-excel-data.xlsx",
+  "docid": 869456,
+  "file": "2021-08-excel-data.xlsx",
+  "bytes": 222545,
+  "sha256": "defd688d19b870fb1e4307a341a2dcd8baed6c8f9a9eda6191bd589212d551be",
+  "retrieved_utc": "2026-12-04T14:05:28Z"
+ },
+ {
+  "month": "2021-09",
+  "url": "https://www.bundesbank.de/resource/blob/873924/8d444044eb27aa9051ada231bfd16a15/472B63F073F071307366337C94F8C870/2021-09-excel-data.xlsx",
+  "docid": 873924,
+  "file": "2021-09-excel-data.xlsx",
+  "bytes": 225660,
+  "sha256": "09f0b59316843bb342f14a489c5473183e1304ad11d361d91863e23b329937ea",
+  "retrieved_utc": "2026-12-04T14:05:30Z"
+ },
+ {
+  "month": "2021-10",
+  "url": "https://www.bundesbank.de/resource/blob/875482/8bff9278cfda81e3f185cf9f72809d26/472B63F073F071307366337C94F8C870/2021-10-excel-data.xlsx",
+  "docid": 875482,
+  "file": "2021-10-excel-data.xlsx",
+  "bytes": 208752,
+  "sha256": "f527287f0e6b2c900011b518ce8df5a3390f7a417bbe9870d2a1e285cd535c25",
+  "retrieved_utc": "2026-12-04T14:05:32Z"
+ },
+ {
+  "month": "2021-11",
+  "url": "https://www.bundesbank.de/resource/blob/878972/a7910d7310b8e625365333a0069c931a/472B63F073F071307366337C94F8C870/2021-11-excel-data.xlsx",
+  "docid": 878972,
+  "file": "2021-11-excel-data.xlsx",
+  "bytes": 223281,
+  "sha256": "addab7c9a15dfc740b49192525bb139c5bd27519d9930cad9ae3cc896c2495b6",
+  "retrieved_utc": "2026-12-04T14:05:34Z"
+ },
+ {
+  "month": "2021-12",
+  "url": "https://www.bundesbank.de/resource/blob/880788/1237a90093147aad500ff1806cb08081/472B63F073F071307366337C94F8C870/2021-12-excel-data.xlsx",
+  "docid": 880788,
+  "file": "2021-12-excel-data.xlsx",
+  "bytes": 207652,
+  "sha256": "d3bc23c0a12a9b2eded3507e07cdcaafdd015f1dce7d7598cc96a86adb24952a",
+  "retrieved_utc": "2026-12-04T14:05:36Z"
+ },
+ {
+  "month": "2022-01",
+  "url": "https://www.bundesbank.de/resource/blob/881876/ff6535e6863676e8bcc685a75fed8a64/472B63F073F071307366337C94F8C870/2022-01-excel-data.xlsx",
+  "docid": 881876,
+  "file": "2022-01-excel-data.xlsx",
+  "bytes": 207790,
+  "sha256": "00f5bed2b63214e428bf36185294d19e62d9ba81a7d9598c24ea97609fa5200f",
+  "retrieved_utc": "2026-12-04T14:05:38Z"
+ },
+ {
+  "month": "2022-02",
+  "url": "https://www.bundesbank.de/resource/blob/883706/dd9a83bcf842eb5129d948242d25ecb5/472B63F073F071307366337C94F8C870/2022-02-excel-data.xlsx",
+  "docid": 883706,
+  "file": "2022-02-excel-data.xlsx",
+  "bytes": 202692,
+  "sha256": "56bf124ee063e277ff731378d2e57659aaedfdfeb2bfa30c1dc284e8b5998721",
+  "retrieved_utc": "2026-12-04T14:05:40Z"
+ },
+ {
+  "month": "2022-03",
+  "url": "https://www.bundesbank.de/resource/blob/885754/f234d4b596c0b6f65f1813a6ca29fb51/472B63F073F071307366337C94F8C870/2022-03-excel-data.xlsx",
+  "docid": 885754,
+  "file": "2022-03-excel-data.xlsx",
+  "bytes": 230791,
+  "sha256": "110101a43916ca6f626a821c6aa9ff5616c15f2e8b87d3eefa651a71c1d6e680",
+  "retrieved_utc": "2026-12-04T14:05:43Z"
+ },
+ {
+  "month": "2022-04",
+  "url": "https://www.bundesbank.de/resource/blob/888292/c61cd1fe9a67131f2074cd0b25d37849/472B63F073F071307366337C94F8C870/2022-04-excel-data.xlsx",
+  "docid": 888292,
+  "file": "2022-04-excel-data.xlsx",
+  "bytes": 192627,
+  "sha256": "9a9e5eadd7910b61830b4736a72b54a9c02d8a4a3b85be166e321de9a343e3b1",
+  "retrieved_utc": "2026-12-04T14:05:45Z"
+ },
+ {
+  "month": "2022-05",
+  "url": "https://www.bundesbank.de/resource/blob/889796/c6ed8516c41938e18762c43e9fb3554a/472B63F073F071307366337C94F8C870/2022-05-excel-data.xlsx",
+  "docid": 889796,
+  "file": "2022-05-excel-data.xlsx",
+  "bytes": 223955,
+  "sha256": "81b35438b1eceb807a5880bf059907fc235d13f48ebe2d67049c024639ab41e4",
+  "retrieved_utc": "2026-12-04T14:05:47Z"
+ },
+ {
+  "month": "2022-06",
+  "url": "https://www.bundesbank.de/resource/blob/891862/48ac62b4f30dd781b784c0ceb4a944da/472B63F073F071307366337C94F8C870/2022-06-excel-data.xlsx",
+  "docid": 891862,
+  "file": "2022-06-excel-data.xlsx",
+  "bytes": 219442,
+  "sha256": "5ff778b5d7ae1de4efa3ed323a87c871901f23d223154c9e6c8300795279e609",
+  "retrieved_utc": "2026-12-04T14:05:49Z"
+ },
+ {
+  "month": "2022-07",
+  "url": "https://www.bundesbank.de/resource/blob/893420/76a2ba65c504822a7668e48b3492c439/472B63F073F071307366337C94F8C870/2022-07-excel-data.xlsx",
+  "docid": 893420,
+  "file": "2022-07-excel-data.xlsx",
+  "bytes": 216667,
+  "sha256": "ee81e82921d876c304d24337cb8d4ad3e200a4962cb94fedc08a745cd3eb46cc",
+  "retrieved_utc": "2026-12-04T14:05:52Z"
+ },
+ {
+  "month": "2022-08",
+  "url": "https://www.bundesbank.de/resource/blob/895044/1972fc3bc8969527d97e9792b115cbcc/472B63F073F071307366337C94F8C870/2022-08-excel-data.xlsx",
+  "docid": 895044,
+  "file": "2022-08-excel-data.xlsx",
+  "bytes": 237224,
+  "sha256": "60a5479871961fd88b16c0c3b885d3ee929c1971f2ab6e80b3cc900c0b8c00ae",
+  "retrieved_utc": "2026-12-04T14:05:55Z"
+ },
+ {
+  "month": "2022-09",
+  "url": "https://www.bundesbank.de/resource/blob/896080/2c10e7638af5ed362827c5ef42625c6b/472B63F073F071307366337C94F8C870/2022-09-excel-data.xlsx",
+  "docid": 896080,
+  "file": "2022-09-excel-data.xlsx",
+  "bytes": 226615,
+  "sha256": "e878e0bec23217ffdb15e1b9d9b4324b380b3a8ce91413f2ea560b69225b11f0",
+  "retrieved_utc": "2026-12-04T14:05:57Z"
+ },
+ {
+  "month": "2022-10",
+  "url": "https://www.bundesbank.de/resource/blob/897342/281da3a6bf7772f2752ec87d8b5102d4/472B63F073F071307366337C94F8C870/2022-10-excel-data.xlsx",
+  "docid": 897342,
+  "file": "2022-10-excel-data.xlsx",
+  "bytes": 217216,
+  "sha256": "c5ce468b3cc6ee2ed80e178b7a90b6c644b0475390dce8564687fd13c4966e77",
+  "retrieved_utc": "2026-12-04T14:06:00Z"
+ },
+ {
+  "month": "2022-11",
+  "url": "https://www.bundesbank.de/resource/blob/899164/4c678734a9c081aebde618b2d1fb36bc/472B63F073F071307366337C94F8C870/2022-11-excel-data.xlsx",
+  "docid": 899164,
+  "file": "2022-11-excel-data.xlsx",
+  "bytes": 224537,
+  "sha256": "d64838153349eb3dd37346c994560355871d93ac377a69fe19ae16bf5e6f3d2a",
+  "retrieved_utc": "2026-12-04T14:06:02Z"
+ },
+ {
+  "month": "2022-12",
+  "url": "https://www.bundesbank.de/resource/blob/901124/6af73fd9bf828fb1df4f2e383ee3dfd1/472B63F073F071307366337C94F8C870/2022-12-excel-data.xlsx",
+  "docid": 901124,
+  "file": "2022-12-excel-data.xlsx",
+  "bytes": 219745,
+  "sha256": "abab555678ecdd7252d4622859238f97d03f23353df738b33945f8bae77b55b2",
+  "retrieved_utc": "2026-12-04T14:06:05Z"
+ },
+ {
+  "month": "2023-01",
+  "url": "https://www.bundesbank.de/resource/blob/901952/653459957f139da95acd7fe1aa3cd774/472B63F073F071307366337C94F8C870/2023-01-excel-data.xlsx",
+  "docid": 901952,
+  "file": "2023-01-excel-data.xlsx",
+  "bytes": 226918,
+  "sha256": "b7e1b8fd468979a89444816b90f1b73a367bb1cf1be3ea73cda2a802d671784e",
+  "retrieved_utc": "2026-12-04T14:06:07Z"
+ },
+ {
+  "month": "2023-02",
+  "url": "https://www.bundesbank.de/resource/blob/901940/c61f5b6163175e91ad578baca79cbeb7/472B63F073F071307366337C94F8C870/2023-02-excel-data.xlsx",
+  "docid": 901940,
+  "file": "2023-02-excel-data.xlsx",
+  "bytes": 208037,
+  "sha256": "14cdaa0c59da995aa4387c19ff6b0fe54ffe3f1228040811d7c4bd4fb93118a6",
+  "retrieved_utc": "2026-12-04T14:06:09Z"
+ },
+ {
+  "month": "2023-03",
+  "url": "https://www.bundesbank.de/resource/blob/901946/9e688b9c1dac4eb2ae8f297891464142/472B63F073F071307366337C94F8C870/2023-03-excel-data.xlsx",
+  "docid": 901946,
+  "file": "2023-03-excel-data.xlsx",
+  "bytes": 235375,
+  "sha256": "076c5a7d4acc471e03570b43675e0df11c64781d86dbb0366d0a9c87418b9c4d",
+  "retrieved_utc": "2026-12-04T14:06:11Z"
+ },
+ {
+  "month": "2023-04",
+  "url": "https://www.bundesbank.de/resource/blob/901942/521e2e1e367260eda034e7e5235ed437/472B63F073F071307366337C94F8C870/2023-04-excel-data.xlsx",
+  "docid": 901942,
+  "file": "2023-04-excel-data.xlsx",
+  "bytes": 185209,
+  "sha256": "6d2150da809ca7be8fb26efdbfaafdfccd75a3bee1575fd390153684236d36f4",
+  "retrieved_utc": "2026-12-04T14:06:13Z"
+ },
+ {
+  "month": "2023-05",
+  "url": "https://www.bundesbank.de/resource/blob/901944/fbbdfad44bb15162e39fdf19be07f27d/472B63F073F071307366337C94F8C870/2023-05-excel-data.xlsx",
+  "docid": 901944,
+  "file": "2023-05-excel-data.xlsx",
+  "bytes": 222686,
+  "sha256": "af7ae884dd780d5f8df5822870f0f39315ca313d7f3ab39ecd367826c6a99975",
+  "retrieved_utc": "2026-12-04T14:06:16Z"
+ },
+ {
+  "month": "2023-06",
+  "url": "https://www.bundesbank.de/resource/blob/901968/979284ec453d85370590627e447b8568/472B63F073F071307366337C94F8C870/2023-06-excel-data.xlsx",
+  "docid": 901968,
+  "file": "2023-06-excel-data.xlsx",
+  "bytes": 226406,
+  "sha256": "74a2ac0de51981b592ad2583ee3d0518eb1169b22914516a150c06b13f1522f8",
+  "retrieved_utc": "2026-12-04T14:06:19Z"
+ },
+ {
+  "month": "2023-07",
+  "url": "https://www.bundesbank.de/resource/blob/901928/37afebf63201a80539fae1a12b1e4472/472B63F073F071307366337C94F8C870/2023-07-excel-data.xlsx",
+  "docid": 901928,
+  "file": "2023-07-excel-data.xlsx",
+  "bytes": 222165,
+  "sha256": "9cd071028bd48e6866f1d4893973b05e4d13a26c78318df3bfda9771e756f9a8",
+  "retrieved_utc": "2026-12-04T14:06:21Z"
+ },
+ {
+  "month": "2023-08",
+  "url": "https://www.bundesbank.de/resource/blob/901938/8e1dd07ca73808bf6ba05ab56568e98d/472B63F073F071307366337C94F8C870/2023-08-excel-data.xlsx",
+  "docid": 901938,
+  "file": "2023-08-excel-data.xlsx",
+  "bytes": 240542,
+  "sha256": "6d8c2e188e2bb46fda8db149e76c306b21b13069bc46b33afcf84102f7f55167",
+  "retrieved_utc": "2026-12-04T14:06:23Z"
+ },
+ {
+  "month": "2023-09",
+  "url": "https://www.bundesbank.de/resource/blob/901948/63ec7fd801d0cc60901da57607dc6294/472B63F073F071307366337C94F8C870/2023-09-excel-data.xlsx",
+  "docid": 901948,
+  "file": "2023-09-excel-data.xlsx",
+  "bytes": 209877,
+  "sha256": "55a893e0304472d923a243ab6a5ab78255aaa107b117fc213368667ccb6364f6",
+  "retrieved_utc": "2026-12-04T14:06:25Z"
+ },
+ {
+  "month": "2023-10",
+  "url": "https://www.bundesbank.de/resource/blob/901958/fc9684c8bbbb8b364c247388b228202d/472B63F073F071307366337C94F8C870/2023-10-excel-data.xlsx",
+  "docid": 901958,
+  "file": "2023-10-excel-data.xlsx",
+  "bytes": 227537,
+  "sha256": "839630c40d83fbd7a0afb4f0726156640435dddfcda6662cd378efd36b260d7c",
+  "retrieved_utc": "2026-12-04T14:06:27Z"
+ },
+ {
+  "month": "2023-11",
+  "url": "https://www.bundesbank.de/resource/blob/901956/2c47f4a3b0599d34f49a4cf3855d1e86/472B63F073F071307366337C94F8C870/2023-11-excel-data.xlsx",
+  "docid": 901956,
+  "file": "2023-11-excel-data.xlsx",
+  "bytes": 228241,
+  "sha256": "62b3e8423bebf5bd876ef044a438f6c70387d7853ceeabcb2b1ca315ad2ee455",
+  "retrieved_utc": "2026-12-04T14:06:29Z"
+ },
+ {
+  "month": "2023-12",
+  "url": "https://www.bundesbank.de/resource/blob/901932/7661513926d8ed53157335ac88e7948b/472B63F073F071307366337C94F8C870/2023-12-excel-data.xlsx",
+  "docid": 901932,
+  "file": "2023-12-excel-data.xlsx",
+  "bytes": 197337,
+  "sha256": "c93928907e655958634a6af1ca8b242ab620467c6ec11d55f20b569fcf1c7906",
+  "retrieved_utc": "2026-12-04T14:06:31Z"
+ },
+ {
+  "month": "2024-01",
+  "url": "https://www.bundesbank.de/resource/blob/920032/c511964d8edc1f9e6c6c0666b3d1fbcf/472B63F073F071307366337C94F8C870/2024-01-excel-data.xlsx",
+  "docid": 920032,
+  "file": "2024-01-excel-data.xlsx",
+  "bytes": 222527,
+  "sha256": "b239af03586237b2973e952a0f7816e6c4690eb2a55051f59608913a2af4ca41",
+  "retrieved_utc": "2026-12-04T14:06:33Z"
+ },
+ {
+  "month": "2024-02",
+  "url": "https://www.bundesbank.de/resource/blob/920026/57348255fce8a4ca18f48b6af31d87ca/472B63F073F071307366337C94F8C870/2024-02-excel-data.xlsx",
+  "docid": 920026,
+  "file": "2024-02-excel-data.xlsx",
+  "bytes": 223575,
+  "sha256": "be7729a22be091ceff1e3493ef587896bdf14423cc33e6495cb9de7180815bb5",
+  "retrieved_utc": "2026-12-04T14:06:35Z"
+ },
+ {
+  "month": "2024-03",
+  "url": "https://www.bundesbank.de/resource/blob/920034/9bc9c84cecfbde5c4d482e2426abe69d/472B63F073F071307366337C94F8C870/2024-03-excel-data.xlsx",
+  "docid": 920034,
+  "file": "2024-03-excel-data.xlsx",
+  "bytes": 210849,
+  "sha256": "5aa59bb3725883ef28a5e4165b867b4b0c1734186779e2d07aa841375092fba9",
+  "retrieved_utc": "2026-12-04T14:06:38Z"
+ },
+ {
+  "month": "2024-04",
+  "url": "https://www.bundesbank.de/resource/blob/920010/18c862b382ebfe15302843a870ceda3e/472B63F073F071307366337C94F8C870/2024-04-excel-data.xlsx",
+  "docid": 920010,
+  "file": "2024-04-excel-data.xlsx",
+  "bytes": 221363,
+  "sha256": "363dcd8ec00fb5f2f723a6e968226af9500941e72da2b89eadb109d7196f23a2",
+  "retrieved_utc": "2026-12-04T14:06:40Z"
+ },
+ {
+  "month": "2024-05",
+  "url": "https://www.bundesbank.de/resource/blob/920028/df9e827b490d719dc33a615ef8bf7bea/472B63F073F071307366337C94F8C870/2024-05-excel-data.xlsx",
+  "docid": 920028,
+  "file": "2024-05-excel-data.xlsx",
+  "bytes": 230711,
+  "sha256": "b9c4b81ec27f0ac61e224f7499d799e22e99a83f5f5c3a942f6d9049cae93f49",
+  "retrieved_utc": "2026-12-04T14:06:43Z"
+ },
+ {
+  "month": "2024-06",
+  "url": "https://www.bundesbank.de/resource/blob/920042/62e00989d2e0ba099736a8a0de02c352/472B63F073F071307366337C94F8C870/2024-06-excel-data.xlsx",
+  "docid": 920042,
+  "file": "2024-06-excel-data.xlsx",
+  "bytes": 209013,
+  "sha256": "df1d1a45b28553363c639cf7b1b54b9ec3c25587c21182f9d20b82645a2bc80d",
+  "retrieved_utc": "2026-12-04T14:06:46Z"
+ },
+ {
+  "month": "2024-07",
+  "url": "https://www.bundesbank.de/resource/blob/920006/b9045497c643304e2b66e3b5603d8fd9/472B63F073F071307366337C94F8C870/2024-07-excel-data.xlsx",
+  "docid": 920006,
+  "file": "2024-07-excel-data.xlsx",
+  "bytes": 241244,
+  "sha256": "c9903b6911735b3c2599b3c24bd59f45d2cae3217d273e3cf5157a0ba69743d3",
+  "retrieved_utc": "2026-12-04T14:06:49Z"
+ },
+ {
+  "month": "2024-08",
+  "url": "https://www.bundesbank.de/resource/blob/920016/2140b50ddf6aa547654a9b773eefa8bb/472B63F073F071307366337C94F8C870/2024-08-excel-data.xlsx",
+  "docid": 920016,
+  "file": "2024-08-excel-data.xlsx",
+  "bytes": 225627,
+  "sha256": "2acc9883b76958198a72b5ab11c348f39224617b1b37d3ae1538b934705b88bb",
+  "retrieved_utc": "2026-12-04T14:06:51Z"
+ },
+ {
+  "month": "2024-09",
+  "url": "https://www.bundesbank.de/resource/blob/920024/b35dc9d256fc5904d471e725ffcf6388/472B63F073F071307366337C94F8C870/2024-09-excel-data.xlsx",
+  "docid": 920024,
+  "file": "2024-09-excel-data.xlsx",
+  "bytes": 214022,
+  "sha256": "eecb2dbe470134a3d89509a2f419041174e380ef06607128966eada073d5b203",
+  "retrieved_utc": "2026-12-04T14:06:53Z"
+ },
+ {
+  "month": "2024-10",
+  "url": "https://www.bundesbank.de/resource/blob/920036/02cca786bafe0c5980dbe7975f50c97a/472B63F073F071307366337C94F8C870/2024-10-excel-data.xlsx",
+  "docid": 920036,
+  "file": "2024-10-excel-data.xlsx",
+  "bytes": 232385,
+  "sha256": "2d7ed899bf7249b875640c8976e19b3c52a81076d03a135bcd8d8def21c16f0a",
+  "retrieved_utc": "2026-12-04T14:06:55Z"
+ },
+ {
+  "month": "2024-11",
+  "url": "https://www.bundesbank.de/resource/blob/920030/d8597f17a091b252a992ed98ccae702e/472B63F073F071307366337C94F8C870/2024-11-excel-data.xlsx",
+  "docid": 920030,
+  "file": "2024-11-excel-data.xlsx",
+  "bytes": 214297,
+  "sha256": "ecfad6451a97eeace6ee7a09a90a74ab38d279f14b202e1c61adf37ae6cecb00",
+  "retrieved_utc": "2026-12-04T14:06:57Z"
+ },
+ {
+  "month": "2024-12",
+  "url": "https://www.bundesbank.de/resource/blob/920004/f80e30b62028760a17ff2ed0d11da49f/472B63F073F071307366337C94F8C870/2024-12-excel-data.xlsx",
+  "docid": 920004,
+  "file": "2024-12-excel-data.xlsx",
+  "bytes": 185591,
+  "sha256": "fc5f664654b6a839e45e08a5458bb2719aadd971cdec94879be3ce9fd3820f36",
+  "retrieved_utc": "2026-12-04T14:07:00Z"
+ },
+ {
+  "month": "2025-01",
+  "url": "https://www.bundesbank.de/resource/blob/947262/a5df42430be2196c3a377bba11499eb1/472B63F073F071307366337C94F8C870/2025-01-excel-data.xlsx",
+  "docid": 947262,
+  "file": "2025-01-excel-data.xlsx",
+  "bytes": 228210,
+  "sha256": "45977786b2d2160e2b250d342a7a55bbbd045f507d4bd0dc4566a6e6d6eec0fb",
+  "retrieved_utc": "2026-12-04T14:07:02Z"
+ },
+ {
+  "month": "2025-02",
+  "url": "https://www.bundesbank.de/resource/blob/947242/9b2ad3a68c430b410bc548f5f201e9a6/472B63F073F071307366337C94F8C870/2025-02-excel-data.xlsx",
+  "docid": 947242,
+  "file": "2025-02-excel-data.xlsx",
+  "bytes": 208941,
+  "sha256": "68a0ccc851df5c12a7ffb9efa8d3af46fbccb789303ab670f88de0f9d53d5deb",
+  "retrieved_utc": "2026-12-04T14:07:04Z"
+ },
+ {
+  "month": "2025-03",
+  "url": "https://www.bundesbank.de/resource/blob/947252/90f8409e2321e14db1e1a46b5bdfe5a8/472B63F073F071307366337C94F8C870/2025-03-excel-data.xlsx",
+  "docid": 947252,
+  "file": "2025-03-excel-data.xlsx",
+  "bytes": 219094,
+  "sha256": "39471bca6b487c5546be3a2ee5a22ead54be9f0cbe42368cf72ed88f1a6f7764",
+  "retrieved_utc": "2026-12-04T14:07:06Z"
+ },
+ {
+  "month": "2025-04",
+  "url": "https://www.bundesbank.de/resource/blob/947266/94e5428f5e838ccd89da0bf774c9fa6f/472B63F073F071307366337C94F8C870/2025-04-excel-data.xlsx",
+  "docid": 947266,
+  "file": "2025-04-excel-data.xlsx",
+  "bytes": 203737,
+  "sha256": "fd873aa23fe89337c14ecfcd15f03641d7186b01c0c4b6280b9a4ccfa313a511",
+  "retrieved_utc": "2026-12-04T14:07:08Z"
+ },
+ {
+  "month": "2025-05",
+  "url": "https://www.bundesbank.de/resource/blob/947244/0fe1a24a613c4c23c37061b3bfa5ba81/472B63F073F071307366337C94F8C870/2025-05-excel-data.xlsx",
+  "docid": 947244,
+  "file": "2025-05-excel-data.xlsx",
+  "bytes": 211900,
+  "sha256": "864a5b95f037eebf41a8ae3548e51c1b7fd7b7fa328721ce026aa357df01f59c",
+  "retrieved_utc": "2026-12-04T14:07:10Z"
+ },
+ {
+  "month": "2025-06",
+  "url": "https://www.bundesbank.de/resource/blob/947268/00c341b2bc7022f60c6b540e7071e22f/472B63F073F071307366337C94F8C870/2025-06-excel-data.xlsx",
+  "docid": 947268,
+  "file": "2025-06-excel-data.xlsx",
+  "bytes": 213984,
+  "sha256": "7ec5b18aae36e5baa4e95c985983f27b0418ddd856e6f0b1d51cb186097742b5",
+  "retrieved_utc": "2026-12-04T14:07:12Z"
+ },
+ {
+  "month": "2025-07",
+  "url": "https://www.bundesbank.de/resource/blob/947248/ef693fbbed4d63eed6e96335e10e91e4/472B63F073F071307366337C94F8C870/2025-07-excel-data.xlsx",
+  "docid": 947248,
+  "file": "2025-07-excel-data.xlsx",
+  "bytes": 235654,
+  "sha256": "18eeb65cfcb1ddf496925e2c638a01a0d62d3a91c49038cdcf7df0c1405e9d2a",
+  "retrieved_utc": "2026-12-04T14:07:14Z"
+ },
+ {
+  "month": "2025-08",
+  "url": "https://www.bundesbank.de/resource/blob/947240/a26c3380d019a1723e8003118d3ff98a/472B63F073F071307366337C94F8C870/2025-08-excel-data.xlsx",
+  "docid": 947240,
+  "file": "2025-08-excel-data.xlsx",
+  "bytes": 214176,
+  "sha256": "f406d6f99b51f6d92851160c096f937c74d43a6dfa33bde5a07e65f26eaf52c8",
+  "retrieved_utc": "2026-12-04T14:07:16Z"
+ },
+ {
+  "month": "2025-09",
+  "url": "https://www.bundesbank.de/resource/blob/947250/07c525887b26b062ca1b22efc9347a78/472B63F073F071307366337C94F8C870/2025-09-excel-data.xlsx",
+  "docid": 947250,
+  "file": "2025-09-excel-data.xlsx",
+  "bytes": 222930,
+  "sha256": "abfc8697698d1b0539f6bf735249f786973e5761ccaae65bd3ac70ce4880b52f",
+  "retrieved_utc": "2026-12-04T14:07:18Z"
+ },
+ {
+  "month": "2025-10",
+  "url": "https://www.bundesbank.de/resource/blob/947256/f18bd63811fc09bd2585101bfcae7c50/472B63F073F071307366337C94F8C870/2025-10-excel-data.xlsx",
+  "docid": 947256,
+  "file": "2025-10-excel-data.xlsx",
+  "bytes": 229791,
+  "sha256": "35191a868d38e5b092994a425577a28e343a4836602d4a02e877c759b76248ad",
+  "retrieved_utc": "2026-12-04T14:07:20Z"
+ },
+ {
+  "month": "2025-11",
+  "url": "https://www.bundesbank.de/resource/blob/947238/ee2b02b910513ed9f5c3c981714dde65/472B63F073F071307366337C94F8C870/2025-11-excel-data.xlsx",
+  "docid": 947238,
+  "file": "2025-11-excel-data.xlsx",
+  "bytes": 201004,
+  "sha256": "6af2ed46186f248234e16dee0cf12b7fe2e86a1dd7ad419197d13e5970c2ff0b",
+  "retrieved_utc": "2026-12-04T14:07:22Z"
+ },
+ {
+  "month": "2025-12",
+  "url": "https://www.bundesbank.de/resource/blob/947258/d429fd41c0855fb7c5f4b830f1a54f45/472B63F073F071307366337C94F8C870/2025-12-excel-data.xlsx",
+  "docid": 947258,
+  "file": "2025-12-excel-data.xlsx",
+  "bytes": 191305,
+  "sha256": "d3a06b979629566a06fcefca1398bd5dd4c9c276fc991ac1c677dddd5d3148bc",
+  "retrieved_utc": "2026-12-04T14:07:25Z"
+ },
+ {
+  "month": "2026-01",
+  "url": "https://www.bundesbank.de/resource/blob/972750/27fb1c2ed1fbb67fb2d0bbb011525cfe/472B63F073F071307366337C94F8C870/2026-01-excel-data.xlsx",
+  "docid": 972750,
+  "file": "2026-01-excel-data.xlsx",
+  "bytes": 212114,
+  "sha256": "0895f9b05706ae49254ed22e3a8d9183ae9f9b78a8d97e76f16bd38f3906d200",
+  "retrieved_utc": "2026-12-04T14:07:27Z"
+ },
+ {
+  "month": "2026-02",
+  "url": "https://www.bundesbank.de/resource/blob/972760/413ad19a38fd0bb4846446b484503522/472B63F073F071307366337C94F8C870/2026-02-excel-data.xlsx",
+  "docid": 972760,
+  "file": "2026-02-excel-data.xlsx",
+  "bytes": 207209,
+  "sha256": "d02622dcca6833c6df374a98272002e7f0684617418abe85cfe33923c680803e",
+  "retrieved_utc": "2026-12-04T14:07:29Z"
+ },
+ {
+  "month": "2026-03",
+  "url": "https://www.bundesbank.de/resource/blob/972748/efe98658adffba55d066887609e21537/472B63F073F071307366337C94F8C870/2026-03-excel-data.xlsx",
+  "docid": 972748,
+  "file": "2026-03-excel-data.xlsx",
+  "bytes": 231804,
+  "sha256": "9f8e65cfff15a4ef528ceaa49e0e733dc6048b10191c4d507a9f166d2db1849d",
+  "retrieved_utc": "2026-12-04T14:07:31Z"
+ },
+ {
+  "month": "2026-04",
+  "url": "https://www.bundesbank.de/resource/blob/972770/3a84a4b5792fa63f952e32967ab46cf3/472B63F073F071307366337C94F8C870/2026-04-excel-data.xlsx",
+  "docid": 972770,
+  "file": "2026-04-excel-data.xlsx",
+  "bytes": 204948,
+  "sha256": "7032950f39fc0245005ebde1da75501725aab88c653aacbfb5110f56ac91351d",
+  "retrieved_utc": "2026-12-04T14:07:32Z"
+ },
+ {
+  "month": "2026-05",
+  "url": "https://www.bundesbank.de/resource/blob/972762/624b6d13b1ee26d0ab2a26d5c488e913/472B63F073F071307366337C94F8C870/2026-05-excel-data.xlsx",
+  "docid": 972762,
+  "file": "2026-05-excel-data.xlsx",
+  "bytes": 210717,
+  "sha256": "1634097d900a43507151a3d450a05c8f8d34e1d67ec2f33feaba1da83811065b",
+  "retrieved_utc": "2026-12-04T14:07:35Z"
+ },
+ {
+  "month": "2026-06",
+  "url": "https://www.bundesbank.de/resource/blob/972772/0c60ee7d1fee15bb18dc52266a4a13a4/472B63F073F071307366337C94F8C870/2026-06-excel-data.xlsx",
+  "docid": 972772,
+  "file": "2026-06-excel-data.xlsx",
+  "bytes": 229350,
+  "sha256": "ffe63c51b6476303ac139da54b0b96e7c91e8d67cac357d345010e46c60c43bb",
+  "retrieved_utc": "2026-12-04T14:07:38Z"
+ },
+ {
+  "month": "2026-07",
+  "url": "https://www.bundesbank.de/resource/blob/972730/5b841e17900ed78be66567d4e9f1ed62/472B63F073F071307366337C94F8C870/2026-07-excel-data.xlsx",
+  "docid": 972730,
+  "file": "2026-07-excel-data.xlsx",
+  "bytes": 164422,
+  "sha256": "ca0d0bdf44c5fbf61b968d890e54b1d4b978a0aec991becf642994cec25e89a2",
+  "retrieved_utc": "2026-12-04T14:07:40Z"
+ },
+ {
+  "month": "2026-08",
+  "url": "https://www.bundesbank.de/resource/blob/972742/c193085297c12920669df4c9cf945a41/472B63F073F071307366337C94F8C870/2026-08-excel-data.xlsx",
+  "docid": 972742,
+  "file": "2026-08-excel-data.xlsx",
+  "bytes": 151392,
+  "sha256": "2828f88a0a56e53af3ff5632ec17ff241c5d474ffa9be3503ba9c2eb8033ac16",
+  "retrieved_utc": "2026-12-04T14:07:42Z"
+ },
+ {
+  "month": "2026-09",
+  "url": "https://www.bundesbank.de/resource/blob/972746/b63a92cc02fe47d0ecdeb1316c0192eb/472B63F073F071307366337C94F8C870/2026-09-excel-data.xlsx",
+  "docid": 972746,
+  "file": "2026-09-excel-data.xlsx",
+  "bytes": 156943,
+  "sha256": "14efc33779ac96addb57feeb360d5d67811fe3658586d298e0d5bd7f7902b03b",
+  "retrieved_utc": "2026-12-04T14:07:44Z"
+ },
+ {
+  "month": "2026-10",
+  "url": "https://www.bundesbank.de/resource/blob/972766/18317aed508a2d70289dbb8bad39562a/472B63F073F071307366337C94F8C870/2026-10-excel-data.xlsx",
+  "docid": 972766,
+  "file": "2026-10-excel-data.xlsx",
+  "bytes": 157568,
+  "sha256": "127b181364dd41f93f62ac89162b5b6fcc7946554cff6dc84cb933cb3e57fa12",
+  "retrieved_utc": "2026-12-04T14:07:46Z"
+ },
+ {
+  "month": "2026-11",
+  "url": "https://www.bundesbank.de/resource/blob/972740/5995288bd1fc0618c76cc30b1f938fd6/472B63F073F071307366337C94F8C870/2026-11-excel-data.xlsx",
+  "docid": 972740,
+  "file": "2026-11-excel-data.xlsx",
+  "bytes": 150989,
+  "sha256": "63b12ee445add58cabf98ba745426414a78bf718e5044258d3ebd8ce08f0ac8c",
+  "retrieved_utc": "2026-12-04T14:07:48Z"
+ }
+]

@@ -1,0 +1,71 @@
+{
+ "market": "de",
+ "quote_days": 1484,
+ "first": "2021-01-04",
+ "end": "2026-10-30",
+ "band_width": 1.0,
+ "days_with_cross_section": 1481,
+ "errors": {},
+ "days_without_cross_section": [
+  {
+   "date": "2022-10-03",
+   "selected": 48,
+   "share": 0.0,
+   "flags": "yields agree with the settlement day for 0% of the coupon bonds"
+  },
+  {
+   "date": "2023-05-12",
+   "selected": 0,
+   "share": 0.0,
+   "flags": "yields agree with the settlement day for 0% of the coupon bonds"
+  },
+  {
+   "date": "2025-04-30",
+   "selected": 50,
+   "share": 0.0,
+   "flags": "yields suggest settlement 2025-05-02 (cal2), rule gives 2025-05-05; published dirty prices carry a different accrual day"
+  }
+ ],
+ "selected_bonds": {
+  "count": 1481.0,
+  "mean": 49.77582714382174,
+  "std": 1.9195957154153822,
+  "min": 46.0,
+  "25%": 48.0,
+  "50%": 50.0,
+  "75%": 51.0,
+  "max": 55.0
+ },
+ "settlement_rule_disagreements": 1,
+ "low_yield_agreement_days": 2,
+ "few_bond_days": 0,
+ "dirty_price_flags": 97,
+ "exclusions": {
+  "green issue": {
+   "per_day_mean": 6.3290627107215105,
+   "per_day_max": 9,
+   "total": 9386
+  },
+  "inflation-linked": {
+   "per_day_mean": 4.243425488873904,
+   "per_day_max": 5,
+   "total": 6293
+  },
+  "longer than the curve range": {
+   "per_day_mean": 13.602157788267027,
+   "per_day_max": 15,
+   "total": 20172
+  },
+  "zero coupon printed, accrued interest charged": {
+   "per_day_mean": 1.7818791946308725,
+   "per_day_max": 2,
+   "total": 1062
+  },
+  "zero-coupon price and yield disagree": {
+   "per_day_mean": 1.0,
+   "per_day_max": 1,
+   "total": 3
+  }
+ },
+ "seconds": 669.9
+}

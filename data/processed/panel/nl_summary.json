@@ -1,0 +1,186 @@
+{
+ "market": "nl",
+ "quote_days": 1486,
+ "first": "2021-01-04",
+ "end": "2026-10-30",
+ "band_width": 2.0,
+ "days_with_cross_section": 1463,
+ "errors": {},
+ "days_without_cross_section": [
+  {
+   "date": "2021-12-24",
+   "selected": 0,
+   "share": 0.0,
+   "flags": "yields agree with the settlement day for 0% of the coupon bonds"
+  },
+  {
+   "date": "2021-12-27",
+   "selected": 0,
+   "share": 0.0,
+   "flags": "yields agree with the settlement day for 0% of the coupon bonds"
+  },
+  {
+   "date": "2021-12-28",
+   "selected": 0,
+   "share": 0.0,
+   "flags": "yields agree with the settlement day for 0% of the coupon bonds"
+  },
+  {
+   "date": "2021-12-29",
+   "selected": 0,
+   "share": 0.0,
+   "flags": "yields agree with the settlement day for 0% of the coupon bonds"
+  },
+  {
+   "date": "2021-12-30",
+   "selected": 0,
+   "share": 0.0,
+   "flags": "yields agree with the settlement day for 0% of the coupon bonds"
+  },
+  {
+   "date": "2022-06-14",
+   "selected": 7,
+   "share": 1.0,
+   "flags": "only 7 bonds inside the curve range"
+  },
+  {
+   "date": "2022-06-15",
+   "selected": 8,
+   "share": 1.0,
+   "flags": "only 8 bonds inside the curve range"
+  },
+  {
+   "date": "2022-12-27",
+   "selected": 0,
+   "share": 0.0,
+   "flags": "yields agree with the settlement day for 0% of the coupon bonds"
+  },
+  {
+   "date": "2022-12-28",
+   "selected": 1,
+   "share": 1.0,
+   "flags": "only 1 bonds inside the curve range"
+  },
+  {
+   "date": "2022-12-29",
+   "selected": 0,
+   "share": 0.0,
+   "flags": "yields agree with the settlement day for 0% of the coupon bonds"
+  },
+  {
+   "date": "2022-12-30",
+   "selected": 0,
+   "share": 0.0,
+   "flags": "yields agree with the settlement day for 0% of the coupon bonds"
+  },
+  {
+   "date": "2023-12-27",
+   "selected": 0,
+   "share": 0.0,
+   "flags": "yields agree with the settlement day for 0% of the coupon bonds"
+  },
+  {
+   "date": "2023-12-28",
+   "selected": 2,
+   "share": 1.0,
+   "flags": "only 2 bonds inside the curve range"
+  },
+  {
+   "date": "2023-12-29",
+   "selected": 0,
+   "share": 0.0,
+   "flags": "yields agree with the settlement day for 0% of the coupon bonds"
+  },
+  {
+   "date": "2024-12-24",
+   "selected": 0,
+   "share": 0.0,
+   "flags": "yields agree with the settlement day for 0% of the coupon bonds"
+  },
+  {
+   "date": "2024-12-27",
+   "selected": 0,
+   "share": 0.0,
+   "flags": "yields agree with the settlement day for 0% of the coupon bonds"
+  },
+  {
+   "date": "2024-12-31",
+   "selected": 0,
+   "share": 0.0,
+   "flags": "yields agree with the settlement day for 0% of the coupon bonds"
+  },
+  {
+   "date": "2025-12-24",
+   "selected": 0,
+   "share": 0.0,
+   "flags": "yields agree with the settlement day for 0% of the coupon bonds"
+  },
+  {
+   "date": "2025-12-29",
+   "selected": 9,
+   "share": 1.0,
+   "flags": "only 9 bonds inside the curve range"
+  },
+  {
+   "date": "2025-12-30",
+   "selected": 8,
+   "share": 1.0,
+   "flags": "only 8 bonds inside the curve range"
+  },
+  {
+   "date": "2025-12-31",
+   "selected": 0,
+   "share": 0.0,
+   "flags": "yields agree with the settlement day for 0% of the coupon bonds"
+  },
+  {
+   "date": "2026-03-04",
+   "selected": 7,
+   "share": 0.5555555555555556,
+   "flags": "yields agree with the settlement day for 56% of the coupon bonds"
+  },
+  {
+   "date": "2026-05-01",
+   "selected": 0,
+   "share": 0.0,
+   "flags": "yields agree with the settlement day for 0% of the coupon bonds"
+  }
+ ],
+ "selected_bonds": {
+  "count": 1463.0,
+  "mean": 16.326725905673275,
+  "std": 0.9714899697609961,
+  "min": 10.0,
+  "25%": 16.0,
+  "50%": 16.0,
+  "75%": 17.0,
+  "max": 18.0
+ },
+ "settlement_rule_disagreements": 0,
+ "low_yield_agreement_days": 17,
+ "few_bond_days": 6,
+ "dirty_price_flags": 0,
+ "exclusions": {
+  "green issue": {
+   "per_day_mean": 1.5228668941979522,
+   "per_day_max": 2,
+   "total": 2231
+  },
+  "longer than the curve range": {
+   "per_day_mean": 6.039402173913044,
+   "per_day_max": 7,
+   "total": 8890
+  },
+  "no annual coupon schedule from maturity": {
+   "per_day_mean": 1.1333333333333333,
+   "per_day_max": 3,
+   "total": 17
+  },
+  "zero-coupon price and yield disagree": {
+   "per_day_mean": 1.0,
+   "per_day_max": 1,
+   "total": 4
+  }
+ },
+ "seconds": 2006.8
+}

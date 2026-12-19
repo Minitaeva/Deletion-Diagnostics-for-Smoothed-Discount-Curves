@@ -1,0 +1,7 @@
+5 cells x 2000 replicates on 20 processes
+[1/5] empirical_gauss05_full_loocv_continuous  (82 s)
+[2/5] nss_flat_gauss05_full_loocv_continuous  (82 s)
+[3/5] nss_normal_gauss05_full_loocv_continuous  (82 s)
+[4/5] nss_inverted_gauss05_full_loocv_continuous  (82 s)
+[5/5] hump_gauss05_full_loocv_continuous  (82 s)
+continuous exit 0

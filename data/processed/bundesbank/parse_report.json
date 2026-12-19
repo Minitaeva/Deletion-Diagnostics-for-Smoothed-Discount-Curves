@@ -1,0 +1,1271 @@
+{
+ "summary": {
+  "months": 71,
+  "sheets": 1507,
+  "sheets_with_issues": 21,
+  "issues": 300,
+  "records": 112498,
+  "first_date": "2021-01-04",
+  "last_date": "2026-11-30",
+  "incomplete_quotes": 86,
+  "layouts": [
+   "new",
+   "old"
+  ],
+  "duplicate_records_dropped": 153,
+  "stale_sheets": [
+   "22.12.2203: sheet name spells 2203-12-22; day 2023-12-22 taken from the title",
+   "24.01.2024: sheet name spells 2024-01-24; day 2024-01-23 taken from the title",
+   "03.05.204: sheet name spells 2204-05-03; day 2024-05-03 taken from the title",
+   "27.08.204: sheet name spells 2204-08-27; day 2024-08-27 taken from the title",
+   "07.07.2025: sheet name spells 2025-07-07; day 2025-07-04 taken from the title",
+   "15.05.2025: sheet name spells 2025-05-15; day 2025-10-15 taken from the title"
+  ]
+ },
+ "months": [
+  {
+   "month": "2021-01",
+   "sha256": "f8740049f9e0b1a33f8a2333920a4b26276947fb6f20129791969062d02c0d17",
+   "sheets": 20,
+   "first": "04.01.2021",
+   "last": "29.01.2021",
+   "records": 1311,
+   "layouts": [
+    "old"
+   ],
+   "incomplete_quotes": 0,
+   "issues": []
+  },
+  {
+   "month": "2021-02",
+   "sha256": "c59dfac004582ef78a1860155ef11d034b6ab1561125f979d1b01b8fd3c3145a",
+   "sheets": 20,
+   "first": "01.02.2021",
+   "last": "26.02.2021",
+   "records": 1353,
+   "layouts": [
+    "old"
+   ],
+   "incomplete_quotes": 0,
+   "issues": []
+  },
+  {
+   "month": "2021-03",
+   "sha256": "5414e171b386c0f405221b4572cdd7b6c985fc91028cd209b0d152e602561395",
+   "sheets": 23,
+   "first": "01.03.2021",
+   "last": "31.03.2021",
+   "records": 1569,
+   "layouts": [
+    "old"
+   ],
+   "incomplete_quotes": 0,
+   "issues": []
+  },
+  {
+   "month": "2021-04",
+   "sha256": "879a40d07b13d54c7eb43d635d3a335fc2ecdfdc447966a00696faeb0e5bb973",
+   "sheets": 20,
+   "first": "01.04.2021",
+   "last": "30.04.2021",
+   "records": 1346,
+   "layouts": [
+    "old"
+   ],
+   "incomplete_quotes": 0,
+   "issues": []
+  },
+  {
+   "month": "2021-05",
+   "sha256": "e071efd104342085454472de2ab21bf8e96d882f732e305e72d53e3d5014508e",
+   "sheets": 20,
+   "first": "03.05.2021",
+   "last": "31.05.2021",
+   "records": 1380,
+   "layouts": [
+    "old"
+   ],
+   "incomplete_quotes": 0,
+   "issues": []
+  },
+  {
+   "month": "2021-06",
+   "sha256": "a9fb084b1174d59b37c8f454df3c0701fab94c3b46da2b554c2ab3fd6a741e93",
+   "sheets": 22,
+   "first": "01.06.2021",
+   "last": "30.06.2021",
+   "records": 1524,
+   "layouts": [
+    "old"
+   ],
+   "incomplete_quotes": 0,
+   "issues": []
+  },
+  {
+   "month": "2021-07",
+   "sha256": "d3a567bed5cc7241943d934d0ad8a4e67a91efefce17e45d2e5c4c95b0945356",
+   "sheets": 22,
+   "first": "01.07.2021",
+   "last": "30.07.2021",
+   "records": 1514,
+   "layouts": [
+    "old"
+   ],
+   "incomplete_quotes": 0,
+   "issues": []
+  },
+  {
+   "month": "2021-08",
+   "sha256": "defd688d19b870fb1e4307a341a2dcd8baed6c8f9a9eda6191bd589212d551be",
+   "sheets": 22,
+   "first": "02.08.2021",
+   "last": "31.08.2021",
+   "records": 1532,
+   "layouts": [
+    "old"
+   ],
+   "incomplete_quotes": 0,
+   "issues": [
+    "27.08.2021: row 62: ISIN printed as DE0001030584, read as DE0001030583",
+    "30.08.2021: row 62: ISIN printed as DE0001030584, read as DE0001030583",
+    "31.08.2021: row 62: ISIN printed as DE0001030584, read as DE0001030583"
+   ]
+  },
+  {
+   "month": "2021-09",
+   "sha256": "09f0b59316843bb342f14a489c5473183e1304ad11d361d91863e23b329937ea",
+   "sheets": 22,
+   "first": "01.09.2021",
+   "last": "30.09.2021",
+   "records": 1560,
+   "layouts": [
+    "old"
+   ],
+   "incomplete_quotes": 0,
+   "issues": [
+    "01.09.2021: row 62: ISIN printed as DE0001030584, read as DE0001030583",
+    "02.09.2021: row 61: ISIN printed as DE0001030584, read as DE0001030583",
+    "03.09.2021: row 61: ISIN printed as DE0001030584, read as DE0001030583",
+    "06.09.2021: row 61: ISIN printed as DE0001030584, read as DE0001030583",
+    "07.09.2021: row 61: ISIN printed as DE0001030584, read as DE0001030583",
+    "08.09.2021: row 61: ISIN printed as DE0001030584, read as DE0001030583",
+    "09.09.2021: row 61: ISIN printed as DE0001030584, read as DE0001030583",
+    "10.09.2021: row 61: ISIN printed as DE0001030584, read as DE0001030583",
+    "13.09.2021: row 61: ISIN printed as DE0001030584, read as DE0001030583",
+    "14.09.2021: row 61: ISIN printed as DE0001030584, read as DE0001030583",
+    "15.09.2021: row 61: ISIN printed as DE0001030584, read as DE0001030583",
+    "16.09.2021: row 61: ISIN printed as DE0001030584, read as DE0001030583",
+    "17.09.2021: row 61: ISIN printed as DE0001030584, read as DE0001030583",
+    "20.09.2021: row 61: ISIN printed as DE0001030584, read as DE0001030583",
+    "21.09.2021: row 61: ISIN printed as DE0001030584, read as DE0001030583",
+    "22.09.2021: row 61: ISIN printed as DE0001030584, read as DE0001030583",
+    "23.09.2021: row 61: ISIN printed as DE0001030584, read as DE0001030583"
+   ]
+  },
+  {
+   "month": "2021-10",
+   "sha256": "f527287f0e6b2c900011b518ce8df5a3390f7a417bbe9870d2a1e285cd535c25",
+   "sheets": 21,
+   "first": "01.10.2021",
+   "last": "29.10.2021",
+   "records": 1473,
+   "layouts": [
+    "old"
+   ],
+   "incomplete_quotes": 0,
+   "issues": []
+  },
+  {
+   "month": "2021-11",
+   "sha256": "addab7c9a15dfc740b49192525bb139c5bd27519d9930cad9ae3cc896c2495b6",
+   "sheets": 22,
+   "first": "01.11.2021",
+   "last": "30.11.2021",
+   "records": 1556,
+   "layouts": [
+    "old"
+   ],
+   "incomplete_quotes": 0,
+   "issues": []
+  },
+  {
+   "month": "2021-12",
+   "sha256": "d3bc23c0a12a9b2eded3507e07cdcaafdd015f1dce7d7598cc96a86adb24952a",
+   "sheets": 21,
+   "first": "01.12.2021",
+   "last": "30.12.2021",
+   "records": 1474,
+   "layouts": [
+    "old"
+   ],
+   "incomplete_quotes": 0,
+   "issues": []
+  },
+  {
+   "month": "2022-01",
+   "sha256": "00f5bed2b63214e428bf36185294d19e62d9ba81a7d9598c24ea97609fa5200f",
+   "sheets": 21,
+   "first": "03.01.2022",
+   "last": "31.01.2022",
+   "records": 1478,
+   "layouts": [
+    "old"
+   ],
+   "incomplete_quotes": 0,
+   "issues": []
+  },
+  {
+   "month": "2022-02",
+   "sha256": "56bf124ee063e277ff731378d2e57659aaedfdfeb2bfa30c1dc284e8b5998721",
+   "sheets": 20,
+   "first": "01.02.2022",
+   "last": "28.02.2022",
+   "records": 1440,
+   "layouts": [
+    "old"
+   ],
+   "incomplete_quotes": 0,
+   "issues": []
+  },
+  {
+   "month": "2022-03",
+   "sha256": "110101a43916ca6f626a821c6aa9ff5616c15f2e8b87d3eefa651a71c1d6e680",
+   "sheets": 23,
+   "first": "01.03.2022",
+   "last": "31.03.2022",
+   "records": 1639,
+   "layouts": [
+    "old"
+   ],
+   "incomplete_quotes": 0,
+   "issues": []
+  },
+  {
+   "month": "2022-04",
+   "sha256": "9a9e5eadd7910b61830b4736a72b54a9c02d8a4a3b85be166e321de9a343e3b1",
+   "sheets": 19,
+   "first": "01.04.2022",
+   "last": "29.04.2022",
+   "records": 1336,
+   "layouts": [
+    "old"
+   ],
+   "incomplete_quotes": 2,
+   "issues": [
+    "07.04.2022: row 73 DE0001030724: incomplete quote (coupon=0.0, clean=81.55, dirty=None)",
+    "07.04.2022: row 74 DE0001102572: incomplete quote (coupon=0.0, clean=79.0, dirty=None)"
+   ]
+  },
+  {
+   "month": "2022-05",
+   "sha256": "81b35438b1eceb807a5880bf059907fc235d13f48ebe2d67049c024639ab41e4",
+   "sheets": 22,
+   "first": "02.05.2022",
+   "last": "31.05.2022",
+   "records": 1573,
+   "layouts": [
+    "old"
+   ],
+   "incomplete_quotes": 0,
+   "issues": []
+  },
+  {
+   "month": "2022-06",
+   "sha256": "5ff778b5d7ae1de4efa3ed323a87c871901f23d223154c9e6c8300795279e609",
+   "sheets": 22,
+   "first": "01.06.2022",
+   "last": "30.06.2022",
+   "records": 1569,
+   "layouts": [
+    "old"
+   ],
+   "incomplete_quotes": 2,
+   "issues": [
+    "08.06.2022: row 74 DE0001030724: incomplete quote (coupon=0.0, clean=65.53, dirty=None)",
+    "08.06.2022: row 75 DE0001102572: incomplete quote (coupon=0.0, clean=62.9, dirty=None)",
+    "28.06.2022: row 42: ISIN printed as DE0011141869, read as DE0011141867",
+    "29.06.2022: row 42: ISIN printed as DE0011141869, read as DE0011141867",
+    "30.06.2022: row 41: ISIN printed as DE0011141869, read as DE0011141867"
+   ]
+  },
+  {
+   "month": "2022-07",
+   "sha256": "ee81e82921d876c304d24337cb8d4ad3e200a4962cb94fedc08a745cd3eb46cc",
+   "sheets": 21,
+   "first": "01.07.2022",
+   "last": "29.07.2022",
+   "records": 1509,
+   "layouts": [
+    "old"
+   ],
+   "incomplete_quotes": 0,
+   "issues": [
+    "01.07.2022: row 41: ISIN printed as DE0011141869, read as DE0011141867",
+    "04.07.2022: row 41: ISIN printed as DE0011141869, read as DE0011141867",
+    "05.07.2022: row 41: ISIN printed as DE0011141869, read as DE0011141867",
+    "06.07.2022: row 41: ISIN printed as DE0011141869, read as DE0011141867",
+    "07.07.2022: row 41: ISIN printed as DE0011141869, read as DE0011141867",
+    "08.07.2022: row 41: ISIN printed as DE0011141869, read as DE0011141867",
+    "11.07.2022: row 41: ISIN printed as DE0011141869, read as DE0011141867",
+    "12.07.2022: row 41: ISIN printed as DE0011141869, read as DE0011141867",
+    "13.7.2022: row 41: ISIN printed as DE0011141869, read as DE0011141867",
+    "14.07.2022: row 41: ISIN printed as DE0011141869, read as DE0011141867",
+    "15.07.2022: row 41: ISIN printed as DE0011141869, read as DE0011141867",
+    "18.07.2022: row 41: ISIN printed as DE0011141869, read as DE0011141867",
+    "19.07.2022: row 41: ISIN printed as DE0011141869, read as DE0011141867",
+    "20.07.2022: row 41: ISIN printed as DE0011141869, read as DE0011141867",
+    "21.07.2022: row 41: ISIN printed as DE0011141869, read as DE0011141867",
+    "22.07.2022: row 41: ISIN printed as DE0011141869, read as DE0011141867",
+    "25.07.2022: row 41: ISIN printed as DE0011141869, read as DE0011141867",
+    "26.07.2022: row 41: ISIN printed as DE0011141869, read as DE0011141867",
+    "27.07.2022: row 41: ISIN printed as DE0011141869, read as DE0011141867",
+    "28.07.2022: row 41: ISIN printed as DE0011141869, read as DE0011141867",
+    "29.07.2022: row 41: ISIN printed as DE0011141869, read as DE0011141867"
+   ]
+  },
+  {
+   "month": "2022-08",
+   "sha256": "60a5479871961fd88b16c0c3b885d3ee929c1971f2ab6e80b3cc900c0b8c00ae",
+   "sheets": 23,
+   "first": "01.08.2022",
+   "last": "31.08.2022",
+   "records": 1673,
+   "layouts": [
+    "old"
+   ],
+   "incomplete_quotes": 0,
+   "issues": [
+    "01.08.2022: row 41: ISIN printed as DE0011141869, read as DE0011141867",
+    "02.08.2022: row 41: ISIN printed as DE0011141869, read as DE0011141867",
+    "03.08.2022: row 41: ISIN printed as DE0011141869, read as DE0011141867",
+    "04.08.2022: row 41: ISIN printed as DE0011141869, read as DE0011141867",
+    "05.08.2022: row 41: ISIN printed as DE0011141869, read as DE0011141867",
+    "08.08.2022: row 41: ISIN printed as DE0011141869, read as DE0011141867",
+    "09.08.2022: row 42: ISIN printed as DE0011141869, read as DE0011141867",
+    "10.08.2022: row 42: ISIN printed as DE0011141869, read as DE0011141867",
+    "11.08.2022: row 42: ISIN printed as DE0011141869, read as DE0011141867",
+    "12.08.2022: row 42: ISIN printed as DE0011141869, read as DE0011141867",
+    "15.08.2022: row 42: ISIN printed as DE0011141869, read as DE0011141867",
+    "16.08.2022: row 42: ISIN printed as DE0011141869, read as DE0011141867",
+    "17.08.2022: row 42: ISIN printed as DE0011141869, read as DE0011141867",
+    "18.08.2022: row 42: ISIN printed as DE0011141869, read as DE0011141867",
+    "19.08.2022: row 42: ISIN printed as DE0011141869, read as DE0011141867",
+    "22.08.2022: row 42: ISIN printed as DE0011141869, read as DE0011141867",
+    "23.08.2022: row 42: ISIN printed as DE0011141869, read as DE0011141867",
+    "24.08.2022: row 42: ISIN printed as DE0011141869, read as DE0011141867",
+    "25.08.2022: row 42: ISIN printed as DE0011141869, read as DE0011141867",
+    "26.08.2022: row 42: ISIN printed as DE0011141869, read as DE0011141867",
+    "29.08.2022: row 42: ISIN printed as DE0011141869, read as DE0011141867",
+    "30.08.2022: row 42: ISIN printed as DE0011141869, read as DE0011141867",
+    "31.08.2022: row 42: ISIN printed as DE0011141869, read as DE0011141867"
+   ]
+  },
+  {
+   "month": "2022-09",
+   "sha256": "e878e0bec23217ffdb15e1b9d9b4324b380b3a8ce91413f2ea560b69225b11f0",
+   "sheets": 22,
+   "first": "01.09.2022",
+   "last": "30.09.2022",
+   "records": 1591,
+   "layouts": [
+    "old"
+   ],
+   "incomplete_quotes": 0,
+   "issues": [
+    "01.09.2022: row 41: ISIN printed as DE0011141869, read as DE0011141867",
+    "02.09.2022: row 41: ISIN printed as DE0011141869, read as DE0011141867"
+   ]
+  },
+  {
+   "month": "2022-10",
+   "sha256": "c5ce468b3cc6ee2ed80e178b7a90b6c644b0475390dce8564687fd13c4966e77",
+   "sheets": 21,
+   "first": "03.10.2022",
+   "last": "31.10.2022",
+   "records": 1515,
+   "layouts": [
+    "old"
+   ],
+   "incomplete_quotes": 0,
+   "issues": []
+  },
+  {
+   "month": "2022-11",
+   "sha256": "d64838153349eb3dd37346c994560355871d93ac377a69fe19ae16bf5e6f3d2a",
+   "sheets": 22,
+   "first": "01.11.2022",
+   "last": "30.11.2022",
+   "records": 1623,
+   "layouts": [
+    "old"
+   ],
+   "incomplete_quotes": 0,
+   "issues": []
+  },
+  {
+   "month": "2022-12",
+   "sha256": "abab555678ecdd7252d4622859238f97d03f23353df738b33945f8bae77b55b2",
+   "sheets": 21,
+   "first": "01.12.2022",
+   "last": "30.12.2022",
+   "records": 1541,
+   "layouts": [
+    "old"
+   ],
+   "incomplete_quotes": 0,
+   "issues": []
+  },
+  {
+   "month": "2023-01",
+   "sha256": "b7e1b8fd468979a89444816b90f1b73a367bb1cf1be3ea73cda2a802d671784e",
+   "sheets": 22,
+   "first": "02.01.2023",
+   "last": "31.01.2023",
+   "records": 1633,
+   "layouts": [
+    "old"
+   ],
+   "incomplete_quotes": 0,
+   "issues": []
+  },
+  {
+   "month": "2023-02",
+   "sha256": "14cdaa0c59da995aa4387c19ff6b0fe54ffe3f1228040811d7c4bd4fb93118a6",
+   "sheets": 20,
+   "first": "01.02.2023",
+   "last": "28.02.2023",
+   "records": 1508,
+   "layouts": [
+    "old"
+   ],
+   "incomplete_quotes": 0,
+   "issues": []
+  },
+  {
+   "month": "2023-03",
+   "sha256": "076c5a7d4acc471e03570b43675e0df11c64781d86dbb0366d0a9c87418b9c4d",
+   "sheets": 23,
+   "first": "01.03.2023",
+   "last": "31.03.2023",
+   "records": 1707,
+   "layouts": [
+    "old"
+   ],
+   "incomplete_quotes": 0,
+   "issues": []
+  },
+  {
+   "month": "2023-04",
+   "sha256": "6d2150da809ca7be8fb26efdbfaafdfccd75a3bee1575fd390153684236d36f4",
+   "sheets": 18,
+   "first": "03.04.2023",
+   "last": "28.04.2023",
+   "records": 1312,
+   "layouts": [
+    "old"
+   ],
+   "incomplete_quotes": 0,
+   "issues": []
+  },
+  {
+   "month": "2023-05",
+   "sha256": "af7ae884dd780d5f8df5822870f0f39315ca313d7f3ab39ecd367826c6a99975",
+   "sheets": 22,
+   "first": "02.05.2023",
+   "last": "31.05.2023",
+   "records": 1613,
+   "layouts": [
+    "old"
+   ],
+   "incomplete_quotes": 73,
+   "issues": [
+    "12.05.2023: row 5 DE0001104842: incomplete quote (coupon=0.0, clean=99.78, dirty=None)",
+    "12.05.2023: row 6 DE0001102325: incomplete quote (coupon=2.0, clean=99.77, dirty=None)",
+    "12.05.2023: row 7 DE0001104859: incomplete quote (coupon=0.0, clean=98.997, dirty=None)",
+    "12.05.2023: row 8 DE0001141786: incomplete quote (coupon=0.0, clean=98.785, dirty=None)",
+    "12.05.2023: row 9 DE0001104867: incomplete quote (coupon=0.0, clean=98.29, dirty=None)",
+    "12.05.2023: row 10 DE0001134922: incomplete quote (coupon=6.25, clean=102.065, dirty=None)",
+    "12.05.2023: row 11 DE0001102333: incomplete quote (coupon=1.75, clean=99.095, dirty=None)",
+    "12.05.2023: row 12 DE0001104875: incomplete quote (coupon=0.0, clean=97.58, dirty=None)",
+    "12.05.2023: row 13 DE0001141794: incomplete quote (coupon=0.0, clean=97.44, dirty=None)",
+    "12.05.2023: row 14 DE0001102358: incomplete quote (coupon=1.5, clean=98.67, dirty=None)",
+    "12.05.2023: row 15 DE0001104883: incomplete quote (coupon=0.2, clean=97.175, dirty=None)",
+    "12.05.2023: row 16 DE0001102366: incomplete quote (coupon=1.0, clean=97.84, dirty=None)",
+    "12.05.2023: row 17 DE0001104891: incomplete quote (coupon=0.0, clean=96.91, dirty=None)",
+    "12.05.2023: row 18 DE0001141802: incomplete quote (coupon=0.0, clean=96.215, dirty=None)",
+    "12.05.2023: row 19 DE0001104909: incomplete quote (coupon=0.0, clean=99.24, dirty=None)",
+    "12.05.2023: row 20 DE0001102374: incomplete quote (coupon=0.5, clean=96.45, dirty=None)",
+    "12.05.2023: row 21 DE000BU22007: incomplete quote (coupon=2.5, clean=99.8, dirty=None)",
+    "12.05.2023: row 22 DE0001141810: incomplete quote (coupon=0.0, clean=95.3, dirty=None)",
+    "12.05.2023: row 23 DE000BU22015: incomplete quote (coupon=2.8, clean=100.47, dirty=None)",
+    "12.05.2023: row 24 DE0001102382: incomplete quote (coupon=1.0, clean=96.77, dirty=None)",
+    "12.05.2023: row 25 DE0001141828: incomplete quote (coupon=0.0, clean=94.31, dirty=None)",
+    "12.05.2023: row 26 DE0001030716: incomplete quote (coupon=0.0, clean=94.44, dirty=None)",
+    "12.05.2023: row 27 DE0001102390: incomplete quote (coupon=0.5, clean=95.06, dirty=None)",
+    "12.05.2023: row 28 DE0001141836: incomplete quote (coupon=0.0, clean=93.46, dirty=None)",
+    "12.05.2023: row 29 DE0001030567: incomplete quote (coupon=0.1, clean=99.9, dirty=None)",
+    "12.05.2023: row 30 DE0001102408: incomplete quote (coupon=0.0, clean=92.9, dirty=None)",
+    "12.05.2023: row 31 DE0001141844: incomplete quote (coupon=0.0, clean=92.6, dirty=None)",
+    "12.05.2023: row 32 DE0001102416: incomplete quote (coupon=0.25, clean=92.98, dirty=None)",
+    "12.05.2023: row 33 DE0001141851: incomplete quote (coupon=0.0, clean=91.75, dirty=None)",
+    "12.05.2023: row 34 DE0001135044: incomplete quote (coupon=6.5, clean=116.77, dirty=None)",
+    "12.05.2023: row 35 DE0001102424: incomplete quote (coupon=0.5, clean=93.26, dirty=None)",
+    "12.05.2023: row 36 DE0001141869: incomplete quote (coupon=1.3, clean=96.26, dirty=None)",
+    "12.05.2023: row 37 DE0001030740: incomplete quote (coupon=1.3, clean=96.53, dirty=None)",
+    "12.05.2023: row 38 DE0001102523: incomplete quote (coupon=0.0, clean=90.76, dirty=None)",
+    "12.05.2023: row 39 DE0001135069: incomplete quote (coupon=5.625, clean=115.11, dirty=None)",
+    "12.05.2023: row 40 DE0001102440: incomplete quote (coupon=0.5, clean=92.58, dirty=None)",
+    "12.05.2023: row 41 DE000BU25000: incomplete quote (coupon=2.2, clean=100.07, dirty=None)",
+    "12.05.2023: row 42 DE0001135085: incomplete quote (coupon=4.75, clean=112.58, dirty=None)",
+    "12.05.2023: row 43 DE0001102457: incomplete quote (coupon=0.25, clean=90.62, dirty=None)",
+    "12.05.2023: row 44 DE0001102556: incomplete quote (coupon=0.0, clean=88.94, dirty=None)",
+    "12.05.2023: row 45 DE0001102465: incomplete quote (coupon=0.25, clean=89.79, dirty=None)",
+    "12.05.2023: row 46 DE0001102473: incomplete quote (coupon=0.0, clean=87.55, dirty=None)",
+    "12.05.2023: row 47 DE0001102622: incomplete quote (coupon=2.1, clean=99.49, dirty=None)",
+    "12.05.2023: row 48 DE0001135143: incomplete quote (coupon=6.25, clean=125.14, dirty=None)",
+    "12.05.2023: row 49 DE0001102499: incomplete quote (coupon=0.0, clean=86.66, dirty=None)",
+    "12.05.2023: row 50 DE0001030559: incomplete quote (coupon=0.5, clean=103.96, dirty=None)",
+    "12.05.2023: row 51 DE0001102507: incomplete quote (coupon=0.0, clean=85.77, dirty=None)",
+    "12.05.2023: row 52 DE0001030708: incomplete quote (coupon=0.0, clean=85.93, dirty=None)",
+    "12.05.2023: row 53 DE0001135176: incomplete quote (coupon=5.5, clean=123.21, dirty=None)",
+    "12.05.2023: row 54 DE0001102531: incomplete quote (coupon=0.0, clean=84.82, dirty=None)",
+    "12.05.2023: row 55 DE0001102564: incomplete quote (coupon=0.0, clean=83.88, dirty=None)",
+    "12.05.2023: row 56 DE0001030732: incomplete quote (coupon=0.0, clean=83.98, dirty=None)",
+    "12.05.2023: row 57 DE0001102580: incomplete quote (coupon=0.0, clean=82.87, dirty=None)",
+    "12.05.2023: row 58 DE0001102606: incomplete quote (coupon=1.7, clean=95.87, dirty=None)",
+    "12.05.2023: row 59 DE000BU2Z007: incomplete quote (coupon=2.3, clean=100.48, dirty=None)",
+    "12.05.2023: row 60 DE000BU3Z005: incomplete quote (coupon=2.3, clean=100.55, dirty=None)",
+    "12.05.2023: row 61 DE0001030583: incomplete quote (coupon=0.1, clean=101.65, dirty=None)",
+    "12.05.2023: row 62 DE0001135226: incomplete quote (coupon=4.75, clean=124.02, dirty=None)",
+    "12.05.2023: row 63 DE0001102515: incomplete quote (coupon=0.0, clean=75.77, dirty=None)",
+    "12.05.2023: row 64 DE0001102549: incomplete quote (coupon=0.0, clean=73.61, dirty=None)",
+    "12.05.2023: row 65 DE0001135275: incomplete quote (coupon=4.0, clean=118.5, dirty=None)",
+    "12.05.2023: row 66 DE0001102598: incomplete quote (coupon=1.0, clean=82.11, dirty=None)",
+    "12.05.2023: row 67 DE0001135325: incomplete quote (coupon=4.25, clean=123.91, dirty=None)",
+    "12.05.2023: row 68 DE0001135366: incomplete quote (coupon=4.75, clean=132.06, dirty=None)",
+    "12.05.2023: row 69 DE0001135432: incomplete quote (coupon=3.25, clean=112.16, dirty=None)",
+    "12.05.2023: row 70 DE0001135481: incomplete quote (coupon=2.5, clean=101.34, dirty=None)",
+    "12.05.2023: row 71 DE0001030575: incomplete quote (coupon=0.1, clean=104.86, dirty=None)",
+    "12.05.2023: row 72 DE0001102341: incomplete quote (coupon=2.5, clean=102.13, dirty=None)",
+    "12.05.2023: row 73 DE0001102432: incomplete quote (coupon=1.25, clean=79.25, dirty=None)",
+    "12.05.2023: row 74 DE0001102481: incomplete quote (coupon=0.0, clean=53.39, dirty=None)",
+    "12.05.2023: row 75 DE0001030724: incomplete quote (coupon=0.0, clean=53.58, dirty=None)",
+    "12.05.2023: row 76 DE0001102572: incomplete quote (coupon=0.0, clean=50.77, dirty=None)",
+    "12.05.2023: row 77 DE0001102614: incomplete quote (coupon=1.8, clean=86.8, dirty=None)"
+   ]
+  },
+  {
+   "month": "2023-06",
+   "sha256": "74a2ac0de51981b592ad2583ee3d0518eb1169b22914516a150c06b13f1522f8",
+   "sheets": 22,
+   "first": "01.06.2023",
+   "last": "30.06.2023",
+   "records": 1618,
+   "layouts": [
+    "old"
+   ],
+   "incomplete_quotes": 0,
+   "issues": []
+  },
+  {
+   "month": "2023-07",
+   "sha256": "9cd071028bd48e6866f1d4893973b05e4d13a26c78318df3bfda9771e756f9a8",
+   "sheets": 21,
+   "first": "03.07.2023",
+   "last": "31.07.2023",
+   "records": 1582,
+   "layouts": [
+    "old"
+   ],
+   "incomplete_quotes": 0,
+   "issues": []
+  },
+  {
+   "month": "2023-08",
+   "sha256": "6d8c2e188e2bb46fda8db149e76c306b21b13069bc46b33afcf84102f7f55167",
+   "sheets": 23,
+   "first": "01.08.2023",
+   "last": "31.08.2023",
+   "records": 1756,
+   "layouts": [
+    "old"
+   ],
+   "incomplete_quotes": 0,
+   "issues": []
+  },
+  {
+   "month": "2023-09",
+   "sha256": "55a893e0304472d923a243ab6a5ab78255aaa107b117fc213368667ccb6364f6",
+   "sheets": 20,
+   "first": "01.09.2023",
+   "last": "28.09.2023",
+   "records": 1508,
+   "layouts": [
+    "old"
+   ],
+   "incomplete_quotes": 0,
+   "issues": []
+  },
+  {
+   "month": "2023-10",
+   "sha256": "839630c40d83fbd7a0afb4f0726156640435dddfcda6662cd378efd36b260d7c",
+   "sheets": 22,
+   "first": "02.10.2023",
+   "last": "31.10.2023",
+   "records": 1646,
+   "layouts": [
+    "old"
+   ],
+   "incomplete_quotes": 0,
+   "issues": []
+  },
+  {
+   "month": "2023-11",
+   "sha256": "62b3e8423bebf5bd876ef044a438f6c70387d7853ceeabcb2b1ca315ad2ee455",
+   "sheets": 22,
+   "first": "01.11.2023",
+   "last": "30.11.2023",
+   "records": 1650,
+   "layouts": [
+    "old"
+   ],
+   "incomplete_quotes": 0,
+   "issues": []
+  },
+  {
+   "month": "2023-12",
+   "sha256": "c93928907e655958634a6af1ca8b242ab620467c6ec11d55f20b569fcf1c7906",
+   "sheets": 19,
+   "first": "01.12.2023",
+   "last": "29.12.2023",
+   "records": 1414,
+   "layouts": [
+    "old"
+   ],
+   "incomplete_quotes": 0,
+   "issues": [
+    "22.12.2203: sheet name spells 2203-12-22; day 2023-12-22 taken from the title"
+   ]
+  },
+  {
+   "month": "2024-01",
+   "sha256": "b239af03586237b2973e952a0f7816e6c4690eb2a55051f59608913a2af4ca41",
+   "sheets": 22,
+   "first": "02.01.2024",
+   "last": "31.01.2024",
+   "records": 1636,
+   "layouts": [
+    "old"
+   ],
+   "incomplete_quotes": 0,
+   "issues": [
+    "24.01.2024: sheet name spells 2024-01-24; day 2024-01-23 taken from the title"
+   ]
+  },
+  {
+   "month": "2024-02",
+   "sha256": "be7729a22be091ceff1e3493ef587896bdf14423cc33e6495cb9de7180815bb5",
+   "sheets": 21,
+   "first": "01.02.2024",
+   "last": "29.02.2024",
+   "records": 1603,
+   "layouts": [
+    "old"
+   ],
+   "incomplete_quotes": 0,
+   "issues": []
+  },
+  {
+   "month": "2024-03",
+   "sha256": "5aa59bb3725883ef28a5e4165b867b4b0c1734186779e2d07aa841375092fba9",
+   "sheets": 20,
+   "first": "01.03.2024",
+   "last": "28.03.2024",
+   "records": 1508,
+   "layouts": [
+    "old"
+   ],
+   "incomplete_quotes": 0,
+   "issues": []
+  },
+  {
+   "month": "2024-04",
+   "sha256": "363dcd8ec00fb5f2f723a6e968226af9500941e72da2b89eadb109d7196f23a2",
+   "sheets": 21,
+   "first": "02.04.2024",
+   "last": "30.04.2024",
+   "records": 1577,
+   "layouts": [
+    "old"
+   ],
+   "incomplete_quotes": 0,
+   "issues": []
+  },
+  {
+   "month": "2024-05",
+   "sha256": "b9c4b81ec27f0ac61e224f7499d799e22e99a83f5f5c3a942f6d9049cae93f49",
+   "sheets": 22,
+   "first": "02.05.2024",
+   "last": "31.05.2024",
+   "records": 1679,
+   "layouts": [
+    "old"
+   ],
+   "incomplete_quotes": 0,
+   "issues": [
+    "03.05.204: sheet name spells 2204-05-03; day 2024-05-03 taken from the title"
+   ]
+  },
+  {
+   "month": "2024-06",
+   "sha256": "df1d1a45b28553363c639cf7b1b54b9ec3c25587c21182f9d20b82645a2bc80d",
+   "sheets": 20,
+   "first": "03.06.2024",
+   "last": "28.06.2024",
+   "records": 1507,
+   "layouts": [
+    "old"
+   ],
+   "incomplete_quotes": 0,
+   "issues": []
+  },
+  {
+   "month": "2024-07",
+   "sha256": "c9903b6911735b3c2599b3c24bd59f45d2cae3217d273e3cf5157a0ba69743d3",
+   "sheets": 23,
+   "first": "01.07.2024",
+   "last": "31.07.2024",
+   "records": 1765,
+   "layouts": [
+    "old"
+   ],
+   "incomplete_quotes": 0,
+   "issues": [
+    "03.07.2024: row 62: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "04.07.2024: row 62: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "05.07.2024: row 62: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "08.07.2024: row 62: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "09.07.2024: row 62: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "10.07.2024: row 62: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "11.07.2024: row 62: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "12.07.2024: row 62: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "15.07.2024: row 62: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "16.07.2024: row 63: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "17.07.2024: row 63: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "18.07.2024: row 63: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "19.07.2024: row 63: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "22.07.2024: row 63: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "23.07.2024: row 64: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "24.07.2024: row 64: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "25.07.2024: row 64: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "26.07.2024: row 64: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "29.07.2024: row 64: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "30.07.2024: row 64: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "31.07.2024: row 64: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031"
+   ]
+  },
+  {
+   "month": "2024-08",
+   "sha256": "2acc9883b76958198a72b5ab11c348f39224617b1b37d3ae1538b934705b88bb",
+   "sheets": 22,
+   "first": "01.08.2024",
+   "last": "30.08.2024",
+   "records": 1702,
+   "layouts": [
+    "old"
+   ],
+   "incomplete_quotes": 0,
+   "issues": [
+    "01.08.2024: row 64: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "02.08.2024: row 64: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "05.08.2024: row 64: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "06.08.2024: row 64: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "07.08.2024: row 64: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "08.08.2024: row 64: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "09.08.2024: row 64: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "12.08.2024: row 64: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "13.08.024: row 63: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "14.08.2024: row 63: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "15.08.2024: row 63: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "16.08.2024: row 63: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "19.08.2024: row 63: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "20.08.2024: row 63: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "21.08.2024: row 63: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "22.08.2024: row 63: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "23.08.2024: row 63: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "26.08.2024: row 63: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "27.08.204: sheet name spells 2204-08-27; day 2024-08-27 taken from the title",
+    "27.08.204: row 63: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "28.08.2024: row 63: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "29.08.2024: row 63: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "30.08.2024: row 63: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031"
+   ]
+  },
+  {
+   "month": "2024-09",
+   "sha256": "eecb2dbe470134a3d89509a2f419041174e380ef06607128966eada073d5b203",
+   "sheets": 21,
+   "first": "02.09.2024",
+   "last": "30.09.2024",
+   "records": 1603,
+   "layouts": [
+    "old"
+   ],
+   "incomplete_quotes": 0,
+   "issues": [
+    "02.09.2024: row 63: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "03.09.2024: row 63: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "04.09.2024: row 63: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "05.09.2024: row 63: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "06.09.2024: row 63: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "09.09.2024: row 63: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "10.09.2024: row 63: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "11.09.2024: row 62: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "12.09.2024: row 62: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "13.09.2024: row 62: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "16.09.2024: row 62: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "17.09.2024: row 62: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "18.09.2024: row 62: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "19.09.2024: row 62: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "20.09.2024: row 62: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "23.09.2024: row 62: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "24.09.2024: row 62: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "25.09.2024: row 62: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "26.09.2024: row 62: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "27.09.2024: row 62: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "30.09.2024: row 62: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031"
+   ]
+  },
+  {
+   "month": "2024-10",
+   "sha256": "2d7ed899bf7249b875640c8976e19b3c52a81076d03a135bcd8d8def21c16f0a",
+   "sheets": 23,
+   "first": "01.10.2024",
+   "last": "31.10.2024",
+   "records": 1744,
+   "layouts": [
+    "old"
+   ],
+   "incomplete_quotes": 0,
+   "issues": [
+    "01.10.2024: row 62: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "02.10.2024: row 62: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "03.10.2024: row 62: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "04.10.2024: row 62: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "07.10.2024: row 62: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "08.10.2024: row 62: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "09.10.2024: row 62: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "10.10.2024: row 62: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "11.10.2024: row 62: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "14.10.2024: row 62: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "15.10.2024: row 62: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "16.10.2024: row 61: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "17.10.2024: row 61: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "18.10.2024: row 61: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "21.10.2024: row 61: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "22.10.2024: row 62: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "23.10.2024: row 62: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "24.10.2024: row 62: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "25.10.2024: row 62: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "28.10.2024: row 62: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "29.10.2024: row 62: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "30.10.2024: row 62: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "31.10.2024: row 62: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031"
+   ]
+  },
+  {
+   "month": "2024-11",
+   "sha256": "ecfad6451a97eeace6ee7a09a90a74ab38d279f14b202e1c61adf37ae6cecb00",
+   "sheets": 21,
+   "first": "01.11.2024",
+   "last": "29.11.2024",
+   "records": 1596,
+   "layouts": [
+    "old"
+   ],
+   "incomplete_quotes": 0,
+   "issues": [
+    "01.11.2024: row 62: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "04.11.2024: row 62: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "05.11.2024: row 62: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "06.11.2024: row 62: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "07.11.2024: row 62: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "08.11.2024: row 62: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "11.11.2024: row 62: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "12.11.2024: row 62: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "13.11.2024: row 62: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "14.11.2024: row 62: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "15.11.2024: row 62: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "18.11.2024: row 62: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "19.11.2024: row 62: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "20.11.2024: row 62: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "21.11.2024: row 62: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "22.11.2024: row 62: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "25.11.2024: row 62: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "26.11.2024: row 62: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "27.11.2024: row 62: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "28.11.2024: row 62: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "29.11.2024: row 62: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031"
+   ]
+  },
+  {
+   "month": "2024-12",
+   "sha256": "fc5f664654b6a839e45e08a5458bb2719aadd971cdec94879be3ce9fd3820f36",
+   "sheets": 18,
+   "first": "02.12.2024",
+   "last": "30.12.2024",
+   "records": 1356,
+   "layouts": [
+    "old"
+   ],
+   "incomplete_quotes": 0,
+   "issues": [
+    "02.12.2024: row 62: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "03.12.2024: row 62: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "04.12.2024: row 62: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "05.12.2024: row 62: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "06.12.2024: row 62: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "09.12.2024: row 62: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "10.12.2024: row 61: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "11.12.2024: row 61: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "12.12.2024: row 61: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "13.12.2024: row 61: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "16.12.2024: row 61: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "17.12.2024: row 61: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "18.12.2024: row 61: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "19.12.2024: row 61: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "20.12.2024: row 61: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "23.12.2024: row 61: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "27.12.2024: row 61: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "30.12.2024: row 61: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031"
+   ]
+  },
+  {
+   "month": "2025-01",
+   "sha256": "45977786b2d2160e2b250d342a7a55bbbd045f507d4bd0dc4566a6e6d6eec0fb",
+   "sheets": 22,
+   "first": "02.01.2025",
+   "last": "31.01.2025",
+   "records": 1686,
+   "layouts": [
+    "old"
+   ],
+   "incomplete_quotes": 0,
+   "issues": [
+    "02.01.2025: row 61: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "03.01.2025: row 61: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "06.01.2025: row 61: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031",
+    "07.01.2025: row 61: ISIN printed as DE000BU2Z03None, read as DE000BU2Z031"
+   ]
+  },
+  {
+   "month": "2025-02",
+   "sha256": "68a0ccc851df5c12a7ffb9efa8d3af46fbccb789303ab670f88de0f9d53d5deb",
+   "sheets": 20,
+   "first": "03.02.2025",
+   "last": "28.02.2025",
+   "records": 1548,
+   "layouts": [
+    "old"
+   ],
+   "incomplete_quotes": 0,
+   "issues": []
+  },
+  {
+   "month": "2025-03",
+   "sha256": "39471bca6b487c5546be3a2ee5a22ead54be9f0cbe42368cf72ed88f1a6f7764",
+   "sheets": 21,
+   "first": "03.03.2025",
+   "last": "31.03.2025",
+   "records": 1618,
+   "layouts": [
+    "old"
+   ],
+   "incomplete_quotes": 0,
+   "issues": []
+  },
+  {
+   "month": "2025-04",
+   "sha256": "fd873aa23fe89337c14ecfcd15f03641d7186b01c0c4b6280b9a4ccfa313a511",
+   "sheets": 20,
+   "first": "01.04.2025",
+   "last": "30.04.2025",
+   "records": 1548,
+   "layouts": [
+    "old"
+   ],
+   "incomplete_quotes": 0,
+   "issues": []
+  },
+  {
+   "month": "2025-05",
+   "sha256": "864a5b95f037eebf41a8ae3548e51c1b7fd7b7fa328721ce026aa357df01f59c",
+   "sheets": 21,
+   "first": "02.05.2025",
+   "last": "30.05.2025",
+   "records": 1638,
+   "layouts": [
+    "old"
+   ],
+   "incomplete_quotes": 0,
+   "issues": []
+  },
+  {
+   "month": "2025-06",
+   "sha256": "7ec5b18aae36e5baa4e95c985983f27b0418ddd856e6f0b1d51cb186097742b5",
+   "sheets": 21,
+   "first": "02.06.2025",
+   "last": "30.06.2025",
+   "records": 1623,
+   "layouts": [
+    "old"
+   ],
+   "incomplete_quotes": 0,
+   "issues": []
+  },
+  {
+   "month": "2025-07",
+   "sha256": "18eeb65cfcb1ddf496925e2c638a01a0d62d3a91c49038cdcf7df0c1405e9d2a",
+   "sheets": 23,
+   "first": "01.07.2025",
+   "last": "31.07.2025",
+   "records": 1824,
+   "layouts": [
+    "old"
+   ],
+   "incomplete_quotes": 0,
+   "issues": [
+    "07.07.2025: sheet name spells 2025-07-07; day 2025-07-04 taken from the title"
+   ]
+  },
+  {
+   "month": "2025-08",
+   "sha256": "f406d6f99b51f6d92851160c096f937c74d43a6dfa33bde5a07e65f26eaf52c8",
+   "sheets": 21,
+   "first": "01.08.2025",
+   "last": "29.08.2025",
+   "records": 1670,
+   "layouts": [
+    "old"
+   ],
+   "incomplete_quotes": 0,
+   "issues": []
+  },
+  {
+   "month": "2025-09",
+   "sha256": "abfc8697698d1b0539f6bf735249f786973e5761ccaae65bd3ac70ce4880b52f",
+   "sheets": 22,
+   "first": "01.09.2025",
+   "last": "30.09.2025",
+   "records": 1749,
+   "layouts": [
+    "old"
+   ],
+   "incomplete_quotes": 0,
+   "issues": []
+  },
+  {
+   "month": "2025-10",
+   "sha256": "35191a868d38e5b092994a425577a28e343a4836602d4a02e877c759b76248ad",
+   "sheets": 23,
+   "first": "01.10.2025",
+   "last": "31.10.2025",
+   "records": 1795,
+   "layouts": [
+    "old"
+   ],
+   "incomplete_quotes": 0,
+   "issues": [
+    "15.05.2025: sheet name spells 2025-05-15; day 2025-10-15 taken from the title"
+   ]
+  },
+  {
+   "month": "2025-11",
+   "sha256": "6af2ed46186f248234e16dee0cf12b7fe2e86a1dd7ad419197d13e5970c2ff0b",
+   "sheets": 20,
+   "first": "03.11.2025",
+   "last": "28.11.2025",
+   "records": 1560,
+   "layouts": [
+    "old"
+   ],
+   "incomplete_quotes": 0,
+   "issues": []
+  },
+  {
+   "month": "2025-12",
+   "sha256": "d3a06b979629566a06fcefca1398bd5dd4c9c276fc991ac1c677dddd5d3148bc",
+   "sheets": 19,
+   "first": "01.12.2025",
+   "last": "30.12.2025",
+   "records": 1470,
+   "layouts": [
+    "old"
+   ],
+   "incomplete_quotes": 0,
+   "issues": []
+  },
+  {
+   "month": "2026-01",
+   "sha256": "0895f9b05706ae49254ed22e3a8d9183ae9f9b78a8d97e76f16bd38f3906d200",
+   "sheets": 21,
+   "first": "02.01.2026",
+   "last": "30.01.2026",
+   "records": 1654,
+   "layouts": [
+    "old"
+   ],
+   "incomplete_quotes": 9,
+   "issues": [
+    "02.01.2026: row 34: ISIN printed as DE000BU3502#N/A, read as DE000BU35025",
+    "02.01.2026: row 34 DE000BU35025: incomplete quote (coupon=None, clean=99.47, dirty=101.01191780821918)",
+    "02.01.2026: row 54: ISIN printed as DE000BU3Z00#N/A, read as DE000BU3Z005",
+    "02.01.2026: row 54 DE000BU3Z005: incomplete quote (coupon=None, clean=97.72, dirty=99.76164383561644)",
+    "02.01.2026: row 61: ISIN printed as DE000BU3Z04#N/A, read as DE000BU3Z047",
+    "02.01.2026: row 61 DE000BU3Z047: incomplete quote (coupon=None, clean=97.5, dirty=99.96507972153604)",
+    "05.01.2026: row 34: ISIN printed as DE000BU3502#N/A, read as DE000BU35025",
+    "05.01.2026: row 34 DE000BU35025: incomplete quote (coupon=None, clean=99.39, dirty=100.94342465753425)",
+    "05.01.2026: row 54: ISIN printed as DE000BU3Z00#N/A, read as DE000BU3Z005",
+    "05.01.2026: row 54 DE000BU3Z005: incomplete quote (coupon=None, clean=97.52, dirty=99.57424657534246)",
+    "05.01.2026: row 61: ISIN printed as DE000BU3Z04#N/A, read as DE000BU3Z047",
+    "05.01.2026: row 61 DE000BU3Z047: incomplete quote (coupon=None, clean=97.26, dirty=99.73877835167303)",
+    "06.01.2026: row 34: ISIN printed as DE000BU3502#N/A, read as DE000BU35025",
+    "06.01.2026: row 34 DE000BU35025: incomplete quote (coupon=None, clean=99.5, dirty=101.05917808219178)",
+    "06.01.2026: row 54: ISIN printed as DE000BU3Z00#N/A, read as DE000BU3Z005",
+    "06.01.2026: row 54 DE000BU3Z005: incomplete quote (coupon=None, clean=97.8, dirty=99.86054794520548)",
+    "06.01.2026: row 61: ISIN printed as DE000BU3Z04#N/A, read as DE000BU3Z047",
+    "06.01.2026: row 61 DE000BU3Z047: incomplete quote (coupon=None, clean=97.59, dirty=100.07562766674152)"
+   ]
+  },
+  {
+   "month": "2026-02",
+   "sha256": "d02622dcca6833c6df374a98272002e7f0684617418abe85cfe33923c680803e",
+   "sheets": 20,
+   "first": "02.02.2026",
+   "last": "27.02.2026",
+   "records": 1608,
+   "layouts": [
+    "old"
+   ],
+   "incomplete_quotes": 0,
+   "issues": []
+  },
+  {
+   "month": "2026-03",
+   "sha256": "9f8e65cfff15a4ef528ceaa49e0e733dc6048b10191c4d507a9f166d2db1849d",
+   "sheets": 22,
+   "first": "02.03.2026",
+   "last": "31.03.2026",
+   "records": 1767,
+   "layouts": [
+    "old"
+   ],
+   "incomplete_quotes": 0,
+   "issues": []
+  },
+  {
+   "month": "2026-04",
+   "sha256": "7032950f39fc0245005ebde1da75501725aab88c653aacbfb5110f56ac91351d",
+   "sheets": 20,
+   "first": "01.04.2026",
+   "last": "30.04.2026",
+   "records": 1577,
+   "layouts": [
+    "old"
+   ],
+   "incomplete_quotes": 0,
+   "issues": []
+  },
+  {
+   "month": "2026-05",
+   "sha256": "1634097d900a43507151a3d450a05c8f8d34e1d67ec2f33feaba1da83811065b",
+   "sheets": 20,
+   "first": "04.05.2026",
+   "last": "29.05.2026",
+   "records": 1580,
+   "layouts": [
+    "old"
+   ],
+   "incomplete_quotes": 0,
+   "issues": []
+  },
+  {
+   "month": "2026-06",
+   "sha256": "ffe63c51b6476303ac139da54b0b96e7c91e8d67cac357d345010e46c60c43bb",
+   "sheets": 22,
+   "first": "01.06.2026",
+   "last": "30.06.2026",
+   "records": 1727,
+   "layouts": [
+    "old"
+   ],
+   "incomplete_quotes": 0,
+   "issues": []
+  },
+  {
+   "month": "2026-07",
+   "sha256": "ca0d0bdf44c5fbf61b968d890e54b1d4b978a0aec991becf642994cec25e89a2",
+   "sheets": 23,
+   "first": "01.07.2026",
+   "last": "31.07.2026",
+   "records": 1835,
+   "layouts": [
+    "new"
+   ],
+   "incomplete_quotes": 0,
+   "issues": []
+  },
+  {
+   "month": "2026-08",
+   "sha256": "2828f88a0a56e53af3ff5632ec17ff241c5d474ffa9be3503ba9c2eb8033ac16",
+   "sheets": 21,
+   "first": "03.08.2026",
+   "last": "31.08.2026",
+   "records": 1688,
+   "layouts": [
+    "new"
+   ],
+   "incomplete_quotes": 0,
+   "issues": []
+  },
+  {
+   "month": "2026-09",
+   "sha256": "14efc33779ac96addb57feeb360d5d67811fe3658586d298e0d5bd7f7902b03b",
+   "sheets": 22,
+   "first": "01.09.2026",
+   "last": "30.09.2026",
+   "records": 1748,
+   "layouts": [
+    "new"
+   ],
+   "incomplete_quotes": 0,
+   "issues": []
+  },
+  {
+   "month": "2026-10",
+   "sha256": "127b181364dd41f93f62ac89162b5b6fcc7946554cff6dc84cb933cb3e57fa12",
+   "sheets": 22,
+   "first": "01.10.2026",
+   "last": "30.10.2026",
+   "records": 1756,
+   "layouts": [
+    "new"
+   ],
+   "incomplete_quotes": 0,
+   "issues": []
+  },
+  {
+   "month": "2026-11",
+   "sha256": "63b12ee445add58cabf98ba745426414a78bf718e5044258d3ebd8ce08f0ac8c",
+   "sheets": 21,
+   "first": "02.11.2026",
+   "last": "30.11.2026",
+   "records": 1680,
+   "layouts": [
+    "new"
+   ],
+   "incomplete_quotes": 0,
+   "issues": []
+  }
+ ]
+}

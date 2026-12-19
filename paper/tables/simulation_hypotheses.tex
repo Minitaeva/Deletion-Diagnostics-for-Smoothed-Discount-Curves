@@ -1,0 +1,9 @@
+Identity of the bias part & 1000 pairs; deviations beyond three standard errors: 12 (2 of 500 with fixed $\lambda$, 10 of 500 with $\lambda$ by cross-validation) & holds with fixed $\lambda$ \\
+Variance bound & 1000 pairs, 0 violations; variance over bound: median 0.36, 5--95\% $0.004$--$0.86$ & holds (conservative) \\
+Plug-in predictor ranks the shift better than $\sqrt{F^2-1}$ & 44 of 50 cells confirmed, 4 refuted & confirmed \\
+A priori bound covers at least 95\% & oracle bound: 0.995 of pairs, minimum 0.955; plug-in bound: 0.975, minimum 0.883 & oracle: confirmed; plug-in: descriptive \\
+Bias-to-noise ratio proportional to curvature over noise & slope 0.14 [0.01; 0.27] against 1; rank correlation of the bias share with $\sigma$ $-0.41$ [$-0.44$; $-0.39$], where a positive one was registered; bias share 0.82, 0.72, 0.60 at $\sigma = 0.02, 0.05, 0.10$ & refuted \\
+Retuning of $\lambda$ & interquartile range of $\lambda'/\lambda$ wider than a factor 4 in 0 of 50 cells against at least 25; median $|$retuning$|/|$deletion$|$ above 0.1 in 3 against at least 38 & refuted \\
+Robustness & heteroscedastic and heavy-tailed noise: 18 of 20, 0 refuted; thin design: 22 of 25; continuous curve: 4 of 5, 0 refuted; true weights: share of pairs at least 95\% 0.880 $\to$ 1.000, mean coverage 0.983 $\to$ 0.993 & confirmed \\
+Out-of-sample error of the deleted bonds: smoothed below Nelson--Siegel outside the family, at most 10\% above inside & outside the family: 10 of 10 cells; inside: at most 10\% above in 2 of 15 ($\tau = 2$) and 3 of 15 (free $\tau$) against the observed prices, in 0 and 0 against the true ones & outside: confirmed; inside: refuted \\
+Median shift of Nelson--Siegel below that of Tikhonov & 18 of 25 cells for $\tau = 2$, 21 of 25 for free $\tau$ & refuted \\

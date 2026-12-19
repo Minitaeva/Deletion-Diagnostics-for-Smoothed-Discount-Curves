@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: >-
+  If you use this repository, please cite the paper and the archived release of
+  the repository on Zenodo.
+title: "How much does a maturity band matter? Exact diagnostics for deleting a band of bonds from a smoothed discount curve"
+type: software
+authors:
+  - family-names: Demin
+    given-names: Aleksei
+    orcid: "https://orcid.org/0000-0001-8388-6553"
+  - family-names: Chaikovskii
+    given-names: Dmitrii
+    orcid: "https://orcid.org/0000-0002-0063-106X"
+  - family-names: Minitaeva
+    given-names: Alina
+    orcid: "https://orcid.org/0000-0002-9197-4219"
+repository-code: "https://github.com/Minitaeva/Deletion-Diagnostics-for-Smoothed-Discount-Curves"
+license: MIT
+version: "2026-12-20"
+date-released: 2026-12-20
