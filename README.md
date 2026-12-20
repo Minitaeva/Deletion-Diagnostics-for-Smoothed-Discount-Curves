@@ -4,7 +4,7 @@
 
 Aleksei Demin, Dmitrii Chaikovskii, Alina Minitaeva
 
-Version 2026-12-20. This repository holds the code, the input data and the stored results of the
+Version 1.0.0. This repository holds the code, the input data and the stored results of the
 paper. Releases of the repository are archived on Zenodo and get a DOI of their own; the Zenodo
 page is linked from the repository page, <https://github.com/Minitaeva/Deletion-Diagnostics-for-Smoothed-Discount-Curves>.
 
@@ -19,7 +19,8 @@ page is linked from the repository page, <https://github.com/Minitaeva/Deletion-
 - `data/processed/` — the tables produced from the input files: daily quotes and fixings, the
   band diagnostics of every trading day of both panels, the evaluation of the Monte Carlo.
 - `simulation/` — the logs of the Monte Carlo runs. The stored replicates are not included;
-  `python reproduce.py simulation` regenerates them (about 13 min with 16 worker processes).
+  `python reproduce.py simulation` regenerates them (13 to 15 min with 16 worker processes); the
+  evaluation stage of `quick` reads them, so run the simulation first or use `all`.
 - `docs/` — the registration of the hypotheses, written before the corresponding computations:
   `PREREGISTRATION_MC.md` (Monte Carlo study, Russian original with its change log),
   `PREREGISTRATION_en.md` (English rendering, with the decisions on the panel study),
@@ -34,10 +35,11 @@ page is linked from the repository page, <https://github.com/Minitaeva/Deletion-
 
 ```
 pip install -r requirements.txt
-python reproduce.py check      # the input files against the checksums
-python reproduce.py fetch      # only when the input files are not on disk
-python reproduce.py quick      # tests, input tables, panels, evaluation, tables, figures
-python reproduce.py all        # the same, with the Monte Carlo run again
+python reproduce.py check       # the input files against the checksums
+python reproduce.py fetch       # only when the input files are not on disk
+python reproduce.py simulation  # the replicates of the Monte Carlo, 13 to 15 min on 16 processes
+python reproduce.py quick       # tests, input tables, panels, evaluation, tables, figures
+python reproduce.py all         # everything: quick and the simulation together
 ```
 
 Each stage can be run on its own and overwrites the output of that stage in this copy. The last
