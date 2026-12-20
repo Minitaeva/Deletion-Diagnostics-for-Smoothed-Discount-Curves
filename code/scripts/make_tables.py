@@ -185,6 +185,75 @@ def leave_one_date_out():
         f"coverage within {coverage}.\n", encoding="utf-8")
 
 
+def scale():
+    """Sentences of Sect. 5.2 on the size of the shift in the simulation and on the bond count as
+    a predictor of it.
+
+    Both are descriptive.  The ranges run over the 50 cross-validated cells of the main design
+    (full and thin design, five true curves, three noise levels); a value of a cell is the median
+    over its replicates (`analyse_simulation.py`, `descriptive`) or the mean of the Spearman
+    correlation over its replicates (`h3`).  The snippets end with the full stop.
+    """
+    h = load(SIM / "hypotheses.json")
+    cells = [r for r in h["descriptive"] if r["cell"].endswith("loocv_knot")]
+    assert len(cells) == 50
+
+    def fmt(x):
+        """Two significant digits below ten, three from ten: 7.3, 107, 0.17, 10.8."""
+        return f"{x:.2g}" if abs(x) < 10 else f"{x:.3g}"
+
+    def span(key):
+        values = [r[key] for r in cells]
+        return f"{fmt(min(values))} to {fmt(max(values))}"
+
+    (OUT / "scale_cells.tex").write_text(
+        f"Across the {len(cells)} cross-validated cells of the main design the median shift of the zero rate at "
+        f"the midpoint of the shortest band is {span('shift_bp_band0')} basis points, in the other bands "
+        f"{span('shift_bp_bands_1_9')} basis points. The information-loss factor of the shortest band is "
+        f"{span('F_band0')}, that of the other bands {span('F_bands_1_9')}. The certificate exceeds the realised "
+        f"shift by a factor of {span('ratio_cert_median')} (medians), and the median absolute cosine between the "
+        f"predicted and the realised direction is {span('cos_abs_median')}.\n", encoding="utf-8")
+
+    rows = h["H3"]["rows"]
+    assert len(rows) == len(cells)
+    ahead = sum(r["rho_n_b"] > r["rho_sqrtF"] for r in rows)
+    closing = (f", the bond count ahead in every cell." if ahead == len(rows)
+               else f", the bond count ahead in {ahead} of the {len(rows)} cells.")
+    (OUT / "rho_bond_count.tex").write_text(
+        f"over the {len(rows)} cells their mean Spearman correlations with the size of the shift are "
+        f"${min(r['rho_sqrtF'] for r in rows):.2f}$ to ${max(r['rho_sqrtF'] for r in rows):.2f}$ and "
+        f"${min(r['rho_n_b'] for r in rows):.2f}$ to ${max(r['rho_n_b'] for r in rows):.2f}$" + closing + "\n",
+        encoding="utf-8")
+
+
+def width_bands():
+    """Clause of Sect. 6.2 on the band widths: the median shift of the bands other than the
+    shortest over the 24 quarterly dates, in every design (`panel_width.py`).  Descriptive."""
+    import pandas as pd
+    words = {1: "one", 2: "two", 3: "three", 4: "four", 5: "five", 6: "six", 7: "seven", 8: "eight",
+             9: "nine", 10: "ten", 11: "eleven", 12: "twelve"}
+    designs = []
+    for market, _ in MARKETS:
+        frame = pd.read_csv(PANEL / f"{market}_width.csv")
+        frame["abs"] = frame["shift_bp"].abs()
+        for width, part in frame.groupby("width"):
+            medians = part.groupby(["band", "t_years"], sort=True)["abs"].median()
+            assert medians.idxmax()[0] == medians.index[0][0]       # the shortest band shifts most
+            designs.append((market, int(width), medians.iloc[1:]))
+    standard = [medians for _, width, medians in designs if width <= 2]
+    bound = np.ceil(10 * max(m.max() for m in standard)) / 10
+    exceptions = [(market, width, medians.idxmax(), medians.max())
+                  for market, width, medians in designs if medians.max() >= bound]
+    assert len(exceptions) <= 1, exceptions
+    clause = f"the median shift of the other bands stays below {bound:.1f} basis points"
+    if exceptions:
+        market, width, (start, years), value = exceptions[0]
+        clause += (f" in every design but the {words[width]}-year one in {PHRASES[market][0]}, where the band "
+                   f"$[{start:g}, {start + width:g})$, evaluated at {words[int(years)]} years, has a median of "
+                   f"{value:.1f} basis points")
+    (OUT / "width_bands.tex").write_text(clause + ",\n", encoding="utf-8")
+
+
 def _num(x):
     """0.117, 49.7, $1.0 \\times 10^{9}$ or $-154$ (a minus sign needs math mode)."""
     if x == 0:
@@ -320,6 +389,8 @@ def main():
     episodes()
     retuning()
     leave_one_date_out()
+    scale()
+    width_bands()
     print("tables written to", OUT)
 
 
