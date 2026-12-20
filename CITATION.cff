@@ -5,12 +5,6 @@ message: >-
 title: "How much does a maturity band matter? Exact diagnostics for deleting a band of bonds from a smoothed discount curve"
 type: software
 authors:
-  - family-names: Demin
-    given-names: Aleksei
-    orcid: "https://orcid.org/0000-0001-8388-6553"
-  - family-names: Chaikovskii
-    given-names: Dmitrii
-    orcid: "https://orcid.org/0000-0002-0063-106X"
   - family-names: Minitaeva
     given-names: Alina
     orcid: "https://orcid.org/0000-0002-9197-4219"

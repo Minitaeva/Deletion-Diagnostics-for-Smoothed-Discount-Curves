@@ -65,9 +65,9 @@ MANUSCRIPT = {
     "external_review/mathematician/R4_theory.tex",
     "external_review/lit_check/verified_references.bib",
 }
-AUTHORS = [("Demin", "Aleksei", "0000-0001-8388-6553"),
-           ("Chaikovskii", "Dmitrii", "0000-0002-0063-106X"),
-           ("Minitaeva", "Alina", "0000-0002-9197-4219")]
+#: the author of the repository: its depositor, as in the copyright line of its licence; the
+#: paper itself has three authors, but the repository is cited through the archive of the code
+REPOSITORY_AUTHOR = ("Minitaeva", "Alina", "0000-0002-9197-4219")
 # The sentence of the README on what the last complete run of the published tree reproduced
 # (docs/REPRODUCTION.md); to be read again against that record whenever the tree changes.
 RUN = ("A complete run on 2026-12-20 from a copy of this repository reproduced every stored "
@@ -207,16 +207,16 @@ def readme_repository(out, version):
 
 def citation(out, version):
     """CITATION.cff: the metadata Zenodo reads from the repository."""
+    family, given, orcid = REPOSITORY_AUTHOR
     lines = ["cff-version: 1.2.0",
              "message: >-",
              "  If you use this repository, please cite the paper and the archived release of",
              "  the repository on Zenodo.",
              'title: "%s"' % title(),
              "type: software",
-             "authors:"]
-    for family, given, orcid in AUTHORS:
-        lines += ["  - family-names: %s" % family, "    given-names: %s" % given,
-                  '    orcid: "https://orcid.org/%s"' % orcid]
+             "authors:",
+             "  - family-names: %s" % family, "    given-names: %s" % given,
+             '    orcid: "https://orcid.org/%s"' % orcid]
     lines += ['repository-code: "%s"' % REPOSITORY, "license: MIT", 'version: "%s"' % version,
               "date-released: %s" % datetime.date.today().isoformat()]
     write(out / "CITATION.cff", "\n".join(lines) + "\n")

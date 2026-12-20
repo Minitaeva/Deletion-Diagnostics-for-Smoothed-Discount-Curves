@@ -2,7 +2,7 @@
 
 ## How much does a maturity band matter? Exact diagnostics for deleting a band of bonds from a smoothed discount curve
 
-Aleksei Demin, Dmitrii Chaikovskii, Alina Minitaeva
+Alina Minitaeva
 
 Version 1.0.0. This repository holds the code, the input data and the stored results of the
 paper. Releases of the repository are archived on Zenodo and get a DOI of their own; the Zenodo
