@@ -4,7 +4,7 @@
 
 Alina Minitaeva
 
-Version 1.0.0. This repository holds the code, the input data and the stored results of the
+Version 1.0.1. This repository holds the code, the input data and the stored results of the
 paper. Releases of the repository are archived on Zenodo and get a DOI of their own; the Zenodo
 page is linked from the repository page, <https://github.com/Minitaeva/Deletion-Diagnostics-for-Smoothed-Discount-Curves>.
 
