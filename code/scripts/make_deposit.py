@@ -45,6 +45,8 @@ REPOSITORY = "https://github.com/Minitaeva/Deletion-Diagnostics-for-Smoothed-Dis
 #: the concept DOI of the archive on Zenodo (the one of the release v1.0.0 is 10.5281/zenodo.25436649);
 #: it resolves to the latest release, so it stays valid when the repository is released again
 DOI = "10.5281/zenodo.25436648"
+#: the repository as owner/name, for the badges of the README
+REPOSITORY_PATH = "Minitaeva/Deletion-Diagnostics-for-Smoothed-Discount-Curves"
 SKIP = {".git", "__pycache__", ".pytest_cache", "build"}
 EXACT = {
     "reproduce.py", "requirements.txt", "pyproject.toml",
@@ -200,6 +202,7 @@ def readme_repository(out, version):
     dsta = json.loads((ROOT / "data" / "raw" / "dsta" / "manifest.json").read_text(encoding="utf-8"))[0]
     text = REPOSITORY_README.read_text(encoding="utf-8").format(
         TITLE=title(), VERSION=version, N_RAW=n_raw, MONTHS=months, REPOSITORY=REPOSITORY, DOI=DOI,
+        DOI_BADGE=DOI.replace("/", "%2F"), REPOSITORY_PATH=REPOSITORY_PATH,
         DSTA_PAGE=dsta["page"], DSTA_FILE=dsta["file"], DSTA_RETRIEVED=dsta["retrieved_utc"][:10],
         RUN=RUN)
     write(out / "README.md", text)

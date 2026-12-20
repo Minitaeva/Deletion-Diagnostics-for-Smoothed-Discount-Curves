@@ -4,6 +4,10 @@
 
 Alina Minitaeva
 
+[![DOI 10.5281/zenodo.25436648](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25436648-007ec6?style=flat-square)](https://doi.org/10.5281/zenodo.25436648)
+[![Latest release](https://img.shields.io/github/v/release/Minitaeva/Deletion-Diagnostics-for-Smoothed-Discount-Curves?style=flat-square&color=6f42c1)](https://github.com/Minitaeva/Deletion-Diagnostics-for-Smoothed-Discount-Curves/releases/latest)
+[![Licence MIT](https://img.shields.io/github/license/Minitaeva/Deletion-Diagnostics-for-Smoothed-Discount-Curves?style=flat-square&color=22863a)](LICENSE)
+
 Version 1.0.1. This repository holds the code, the input data and the stored results of the
 paper. Releases of the repository are archived on Zenodo and get a DOI of their own; the Zenodo
 page is linked from the repository page, <https://github.com/Minitaeva/Deletion-Diagnostics-for-Smoothed-Discount-Curves>.
