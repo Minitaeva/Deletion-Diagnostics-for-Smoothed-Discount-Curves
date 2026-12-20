@@ -84,5 +84,6 @@ to the content of its website unless stated otherwise.
 
 ## Citation
 
-To cite this repository, use the reference of its archived release given on the Zenodo page linked
-from the repository page.
+To cite this repository, cite the DOI of its archive on Zenodo,
+https://doi.org/10.5281/zenodo.25436648: it resolves to the latest release, and every release has a DOI of its own
+on the Zenodo page.

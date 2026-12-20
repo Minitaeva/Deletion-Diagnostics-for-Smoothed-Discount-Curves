@@ -42,6 +42,9 @@ README = ROOT / "docs" / "DEPOSIT_README.md"
 REPOSITORY_README = ROOT / "docs" / "REPOSITORY_README.md"
 LICENCE = ROOT / "docs" / "LICENSE_MIT.txt"
 REPOSITORY = "https://github.com/Minitaeva/Deletion-Diagnostics-for-Smoothed-Discount-Curves"
+#: the concept DOI of the archive on Zenodo (the one of the release v1.0.0 is 10.5281/zenodo.25436649);
+#: it resolves to the latest release, so it stays valid when the repository is released again
+DOI = "10.5281/zenodo.25436648"
 SKIP = {".git", "__pycache__", ".pytest_cache", "build"}
 EXACT = {
     "reproduce.py", "requirements.txt", "pyproject.toml",
@@ -196,7 +199,7 @@ def readme_repository(out, version):
     n_raw, months = raw_inputs()
     dsta = json.loads((ROOT / "data" / "raw" / "dsta" / "manifest.json").read_text(encoding="utf-8"))[0]
     text = REPOSITORY_README.read_text(encoding="utf-8").format(
-        TITLE=title(), VERSION=version, N_RAW=n_raw, MONTHS=months, REPOSITORY=REPOSITORY,
+        TITLE=title(), VERSION=version, N_RAW=n_raw, MONTHS=months, REPOSITORY=REPOSITORY, DOI=DOI,
         DSTA_PAGE=dsta["page"], DSTA_FILE=dsta["file"], DSTA_RETRIEVED=dsta["retrieved_utc"][:10],
         RUN=RUN)
     write(out / "README.md", text)
